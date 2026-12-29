@@ -1,0 +1,653 @@
+<!doctype html>
+<html lang="de" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbf4e8" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#241c18" />
+    <title>One Run Ahead – Lauf-App mit Trainingsplan für iPhone und Apple Watch</title>
+    <link rel="canonical" href="https://onerunahead.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="One Run Ahead" />
+    <meta property="og:title" content="One Run Ahead – Lauf-App mit Trainingsplan für iPhone und Apple Watch" />
+    <meta
+      property="og:description"
+      content="Dein Coach denkt einen Lauf voraus. Trainiere mit Jana oder Marc und einem persönlichen Laufplan für dein iPhone, mit oder ohne Apple Watch."
+    />
+    <meta property="og:url" content="https://onerunahead.com/" />
+    <meta property="og:locale" content="de_DE" />
+    <meta property="og:image" content="https://onerunahead.com/img/fluss.jpg" />
+    <meta property="og:image:width" content="1100" />
+    <meta property="og:image:height" content="825" />
+    <meta property="og:image:alt" content="One Run Ahead – Läuferin am Fluss im Morgenlicht" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="apple-touch-icon" href="icon-256.jpg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "@id": "https://onerunahead.com/#app",
+            "name": "One Run Ahead",
+            "description": "Dein Coach denkt einen Lauf voraus. Trainiere mit Jana oder Marc und einem persönlichen Laufplan für dein iPhone, mit oder ohne Apple Watch.",
+            "url": "https://onerunahead.com/",
+            "image": "https://onerunahead.com/img/fluss.jpg",
+            "inLanguage": "de",
+            "applicationCategory": "HealthApplication",
+            "applicationSubCategory": "Lauftraining",
+            "operatingSystem": "iOS, watchOS",
+            "availableOnDevice": "iPhone, Apple Watch",
+            "featureList": [
+              "Persönlicher Trainingsplan vom Einstieg bis zum Marathon",
+              "Coach Marc oder Jana mit Stimme im Lauf",
+              "Läuft auf iPhone und Apple Watch",
+              "Krafttraining mit 56 Übungen als Video",
+              "Liest Läufe, Puls, Schlaf und HRV aus Apple Health",
+              "Ohne Konto, Plan und Tagebuch bleiben auf dem Gerät"
+            ],
+            "publisher": {
+              "@type": "Organization",
+              "name": "Leotio GmbH",
+              "url": "https://leotio.com/"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://onerunahead.com/#website",
+            "name": "One Run Ahead",
+            "url": "https://onerunahead.com/",
+            "inLanguage": "de",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Leotio GmbH",
+              "url": "https://leotio.com/"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://onerunahead.com/#fragen",
+            "inLanguage": "de",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Wie entsteht mein erster Laufplan?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Du legst dein Ziel und deine Lauftage fest. Wenn du möchtest, liest die App deine bisherigen Läufe aus Apple Health. Du siehst sofort einen ersten Plan. Ein lockerer Messlauf hilft anschließend, die Tempi genauer auf dich abzustimmen."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Kann ich ganz von vorn anfangen?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Ja. Du wechselst zwischen Laufen und Gehen, bis du 30 Minuten am Stück laufen kannst. Jana oder Marc sagt dir, wann du wechselst. Für den Einstieg brauchst du keinen Messlauf."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Wer entscheidet über mein Training?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Feste Regeln aus Sportwissenschaft und Trainerpraxis berechnen den Plan auf deinem iPhone. Die Quellen kannst du in der App nachlesen. Ein Sprachmodell ändert deinen Plan nicht. Wenn du es erlaubst, berücksichtigt die App Schlaf, Ruhepuls und Herzratenvariabilität aus Apple Health. Eine kurze Nacht allein ändert den Plan noch nicht."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Gibt es auch Krafttraining und Laufstrecken?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Jana zeigt dir 56 Kraftübungen mit und ohne Hanteln. Für deine Läufe kannst du Runden in der Nähe finden oder eigene Strecken zeichnen. Karten lassen sich auch ohne Netz nutzen. Zu den Übungen und Funktionen"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Wo bleiben meine Trainingsdaten?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Plan und Tagebuch liegen auf deinem iPhone, deine Läufe in Apple Health. Du brauchst kein Konto. Die App hat keine Werbung und kein Tracking. Wetter, Karten und das Teilen von Läufen sind optional. Welche Daten diese Funktionen nutzen, steht im Datenschutz."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Was passiert, wenn ich eine Woche ausfalle?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Nichts Schlimmes. Der Plan bestraft dich nicht und lässt dich nichts nachholen. Je nachdem, wie lange du weg warst, steigt ihr ruhiger wieder ein, und dann geht es weiter."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Kann ich bei Beschwerden einfach weiterlaufen?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Bitte nicht. Sobald du in der App Schmerzen oder Warnzeichen meldest, pausiert sie dein Training und rät dir, das ärztlich abklären zu lassen. Die App gibt Trainingsempfehlungen und stellt keine Diagnosen. Bei Vorerkrankungen sprich vorher mit deiner Ärztin oder deinem Arzt."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Was kostet die App?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Die Beta ist kostenlos. Auch nach dem Start ist dein erster Lauf kostenlos. Brichst du ihn früh ab, hast du bis zu drei Versuche. Die weiteren Preise findest du zum Start im App Store."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <meta
+      name="description"
+      content="Dein Coach denkt einen Lauf voraus. Trainiere mit Jana oder Marc und einem persönlichen Laufplan für dein iPhone, mit oder ohne Apple Watch."
+    />
+    <link rel="icon" href="img/zeichen.svg" />
+    <link rel="stylesheet" href="start.css?v=kopf" />
+    <script src="start.js?v=kopf" defer></script>
+    <script src="beta.js" defer></script>
+  </head>
+  <body id="oben">
+    <svg width="0" height="0" aria-hidden="true" focusable="false" style="position: absolute">
+      <defs>
+        <symbol id="arrow" viewBox="0 0 24 24">
+          <path
+            d="M3.5 12h16M13 5l7 7-7 7"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.1"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </symbol>
+        <symbol id="bars" viewBox="0 0 28 24">
+          <path
+            d="M3 20l1.5-6M11 20l3-12M19 20l4.5-18"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="5"
+            stroke-linecap="round"
+          />
+        </symbol>
+        <symbol id="play" viewBox="0 0 24 24">
+          <path d="M6 4Q6 2 8 3L21 11Q23 12 21 13L8 21Q6 22 6 20Z" fill="currentColor" />
+        </symbol>
+        <symbol id="pause" viewBox="0 0 24 24">
+          <path d="M6 4H10V20H6ZM14 4H18V20H14Z" fill="currentColor" />
+        </symbol>
+        <symbol id="moon" viewBox="0 0 24 24">
+          <path d="M20.5 14.2A9 9 0 0 1 9.8 3.5a9 9 0 1 0 10.7 10.7ZM17 3v5m-2.5-2.5h5" />
+        </symbol>
+        <symbol id="sun" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="4.3" />
+          <path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2.4 2.4m11.2 11.2L20 20m0-16-2.4 2.4M6.4 17.6 4 20" />
+        </symbol>
+        <symbol id="cross" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19" /></symbol>
+        <symbol id="vac" viewBox="0 0 24 24">
+          <rect x="2" y="7" width="20" height="14" rx="3" />
+          <path d="M8 7V5q0-2 2-2h4q2 0 2 2v2M7 7v14M17 7v14" />
+        </symbol>
+        <symbol id="tick" viewBox="0 0 24 24"><path d="M3 13l6 6L21 5" /></symbol>
+      </defs>
+    </svg>
+    <a class="skip" href="#plan">Zum Beispielplan</a>
+    <header>
+      <div class="page top">
+        <a class="logo" href="#oben" aria-label="One Run Ahead – Seitenanfang"
+          ><img src="img/zeichen.svg" width="46" height="46" alt="" />One Run Ahead</a
+        >
+        <div id="kopfbahn">
+          <div class="straight" aria-hidden="true"><i></i><i></i><i></i></div>
+          <button type="button" id="head-toggle" aria-label="Läufer pausieren" title="Läufer pausieren">
+            <svg class="icon" aria-hidden="true"><use href="#pause" /></svg>
+          </button>
+        </div>
+        <nav id="links" aria-label="Hauptmenü">
+          <a href="#plan">Dein Plan</a><a href="#coaches">Jana &amp; Marc</a><a href="#uhr">Apple Watch</a
+          ><a href="#fragen">Fragen</a>
+        </nav>
+        <a href="#testen" class="btn small"
+          >Zur Beta <svg class="icon" aria-hidden="true"><use href="#arrow" /></svg
+        ></a>
+        <button id="menu" aria-label="Menü öffnen" aria-expanded="false" aria-controls="links">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+    <main>
+      <section class="hero page" aria-label="One Run Ahead">
+        <div class="intro">
+          <p class="label">
+            <svg aria-hidden="true"><use href="#bars" /></svg>Lauf-App für iPhone und Apple Watch
+          </p>
+          <h1>Dein Coach denkt<br /><em>einen Lauf voraus.</em></h1>
+          <p class="lead">
+            Du trainierst mit Jana oder Marc. Wenn die Woche anders läuft, siehst du, was sich in deinem Laufplan
+            ändert und warum.
+          </p>
+          <div class="actions">
+            <a href="#plan" class="btn"
+              >Plan ausprobieren <svg aria-hidden="true" class="icon down"><use href="#arrow" /></svg
+            ></a>
+            <a href="#coaches" class="hear"
+              ><span class="duo"
+                ><img src="img/jana-portraet-2.jpg" alt="" /><img src="img/marc-portraet.jpg" alt="" /></span
+              ><span>Coaches anhören</span></a
+            >
+          </div>
+        </div>
+        <figure class="scene" id="scene">
+          <div id="stadium">
+            <div class="photo">
+              <img
+                alt="Eine Läuferin am Fluss im Morgenlicht"
+                src="img/fluss.jpg"
+                fetchpriority="high"
+                width="1100"
+                height="825"
+              />
+            </div>
+            <svg class="track" viewBox="0 0 640 455" aria-hidden="true">
+              <path fill="var(--pine)" d="M95 448L126 358 215 379Z" />
+              <rect
+                x="20"
+                y="20"
+                width="600"
+                height="363"
+                rx="181.5"
+                stroke="var(--pine)"
+                stroke-width="38"
+                fill="none"
+              />
+              <rect
+                x="13"
+                y="13"
+                width="614"
+                height="377"
+                rx="188.5"
+                stroke="#f8efdb"
+                opacity=".58"
+                stroke-width="1.7"
+                fill="none"
+              />
+              <rect
+                x="27"
+                y="27"
+                width="586"
+                height="349"
+                rx="174.5"
+                stroke="#f8efdb"
+                opacity=".58"
+                stroke-width="1.7"
+                fill="none"
+              />
+              <path
+                id="lap"
+                d="M201.5 383H438.5A181.5 181.5 0 0 0 438.5 20H201.5A181.5 181.5 0 0 0 201.5 383Z"
+                fill="none"
+              />
+              <g id="dots" stroke="var(--pine)" stroke-width="3">
+                <circle cx="162" cy="379" r="9.5" fill="#99dfb4" />
+                <circle cx="212" cy="383" r="9.5" fill="#faf5df" />
+                <circle cx="273" cy="383" r="10" fill="#ff9067" />
+              </g>
+            </svg>
+          </div>
+          <div
+            class="device smallwatch"
+            role="img"
+            aria-label="Apple Watch mit der App im lockeren Lauf. Puls 127, im Zielbereich."
+          >
+            <div class="case"><i></i><b></b><img src="img/uhr-locker.png" alt="" /></div>
+          </div>
+          <button type="button" id="run-toggle" aria-label="Läufer pausieren" title="Läufer pausieren">
+            <svg class="icon" aria-hidden="true"><use href="#pause" /></svg>
+          </button>
+        </figure>
+      </section>
+      <section class="week" id="plan" aria-labelledby="planTitle">
+        <div class="page planLayout" id="woche">
+          <div class="flow">
+            <p class="label">
+              <svg aria-hidden="true"><use href="#bars" /></svg>Deine Beispielwoche
+            </p>
+            <h2 id="planTitle">Was kommt <em>dazwischen?</em></h2>
+            <p class="use">Tippe an, was dir diese Woche passiert. Wie würdest du weitertrainieren?</p>
+            <div class="choose" role="group" aria-label="Situation auswählen">
+              <button aria-pressed="true" data-event="sleep">
+                <svg aria-hidden="true" class="line"><use href="#moon" /></svg>Zwei kurze Nächte
+              </button>
+              <button aria-pressed="false" data-event="hot">
+                <svg aria-hidden="true" class="line"><use href="#sun" /></svg>27 °C
+              </button>
+              <button aria-pressed="false" data-event="skip">
+                <svg aria-hidden="true" class="line"><use href="#cross" /></svg>Lauf verpasst
+              </button>
+              <button aria-pressed="false" data-event="back">
+                <svg aria-hidden="true" class="line"><use href="#vac" /></svg>Nach dem Urlaub
+              </button>
+              <button aria-pressed="false" data-event="base">
+                <svg aria-hidden="true" class="line"><use href="#tick" /></svg>Alles nach Plan
+              </button>
+            </div>
+            <details class="rules">
+              <summary>Wie wird dein Plan berechnet?</summary>
+              <p>
+                Dein iPhone berechnet den Plan nach festen Regeln aus der Sportwissenschaft und der Trainerpraxis.
+                Zu jeder Regel kannst du in der App die Quelle nachlesen.
+              </p>
+              <p>
+                Wenn du deine Schlafdaten in Apple Health freigibst, kann dein Coach nach zwei kurzen Nächten vor
+                einem Tempolauf einen Tausch vorschlagen. Eine einzelne kurze Nacht ändert den Plan noch nicht.
+              </p>
+              <a href="training.html#wissenschaft">Die Wissenschaft dahinter →</a>
+            </details>
+          </div>
+          <div class="story" id="story">
+            <div class="chartHead">
+              <h3 id="caption">Donnerstag</h3>
+              <span id="status">Vorschlag von Jana</span>
+            </div>
+            <div class="change" id="change">
+              <s>45 Min. Tempo</s><svg class="icon" aria-hidden="true"><use href="#arrow" /></svg
+              ><strong>45 Min. locker</strong>
+            </div>
+            <div class="days" id="days" role="list" aria-label="Beispielwoche mit Dauer und Laufart"></div>
+            <div class="coachline" aria-live="polite" aria-atomic="true">
+              <img src="img/jana-portraet-2.jpg" alt="Jana" id="face" />
+              <div>
+                <p id="quote">„Du hast zwei Nächte kurz geschlafen. Wollen wir das Tempo heute locker laufen?“</p>
+                <p id="explain">Du entscheidest, ob du den Vorschlag übernimmst.</p>
+              </div>
+            </div>
+            <div class="decide" id="decide">
+              <button id="yes">Locker laufen</button><button id="no">Tempo behalten</button>
+            </div>
+            <noscript
+              ><p>Die Beispielwoche mit allen fünf Situationen kannst du mit JavaScript ausprobieren.</p></noscript
+            >
+          </div>
+        </div>
+      </section>
+      <section class="page coaches" id="coaches" aria-labelledby="coachTitle">
+        <div class="sectionHead">
+          <div>
+            <p class="label">
+              <svg aria-hidden="true"><use href="#bars" /></svg>Dein Coach im Ohr
+            </p>
+            <h2 id="coachTitle">Mit wem <em>läufst du?</em></h2>
+          </div>
+          <p>
+            Der Plan ist derselbe. Der Ton ist anders. Hör dir beide an und entscheide, wer dich beim Laufen
+            begleitet.
+          </p>
+        </div>
+        <div class="pair">
+          <article class="profile">
+            <figure class="clip">
+              <video
+                playsinline
+                preload="none"
+                controls
+                poster="img/jana-portraet-2.jpg"
+                src="img/jana-vorstellung-2.mp4"
+                aria-label="Jana stellt sich vor"
+                aria-describedby="qJana"
+              ></video>
+              <button class="voice" aria-label="Jana abspielen">
+                <svg class="icon" aria-hidden="true"><use href="#play" /></svg>
+              </button>
+            </figure>
+            <div>
+              <h3>Jana</h3>
+              <p class="fine">Zugewandt und klar</p>
+              <blockquote id="qJana">
+                „Ich bin Jana. Bei mir musst du nichts nachholen und nichts beweisen. Wir schauen jeden Tag, was
+                dir guttut.“
+              </blockquote>
+              <button class="sound" data-voice="Jana">Jana anhören <span>0:08</span></button>
+            </div>
+          </article>
+          <article class="profile">
+            <figure class="clip">
+              <video
+                playsinline
+                preload="none"
+                controls
+                poster="img/marc-portraet.jpg"
+                src="img/marc-vorstellung-2.mp4"
+                aria-label="Marc stellt sich vor"
+                aria-describedby="qMarc"
+              ></video>
+              <button class="voice" aria-label="Marc abspielen">
+                <svg class="icon" aria-hidden="true"><use href="#play" /></svg>
+              </button>
+            </figure>
+            <div>
+              <h3>Marc</h3>
+              <p class="fine">Ruhig und auf den Punkt</p>
+              <blockquote id="qMarc">
+                „Ich bin Marc. Du sagst mir dein Ziel, ich baue den Weg dahin. Und wenn deine Woche anders läuft,
+                passe ich ihn an.“
+              </blockquote>
+              <button class="sound" data-voice="Marc">Marc anhören <span>0:07</span></button>
+            </div>
+          </article>
+        </div>
+        <p class="note">
+          Jana und Marc sind erfundene Figuren. Ihre Bilder, Stimmen und Videos sind mit KI erzeugt.
+        </p>
+      </section>
+      <section class="wrist" id="uhr" aria-labelledby="watchTitle">
+        <div class="page wristGrid">
+          <div class="mock">
+            <svg viewBox="0 0 550 400" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="22" y="46" width="506" height="308" rx="154" />
+                <rect x="41" y="65" width="468" height="270" rx="135" />
+                <rect x="60" y="84" width="430" height="232" rx="116" />
+              </g>
+              <circle cx="135" cy="78" r="9" fill="#bc4f2e" />
+              <circle cx="98" cy="96" r="9" fill="#30735a" />
+            </svg>
+            <div class="device">
+              <div class="case">
+                <i></i><b></b
+                ><img
+                  id="screen"
+                  src="img/uhr-locker.png"
+                  alt="Puls 127, im Zielbereich von 118 bis 135 Schlägen pro Minute."
+                /><img
+                  hidden
+                  src="img/uhr-ruhiger.png"
+                  alt="Puls 146. Die Uhr empfiehlt, etwas ruhiger zu laufen."
+                /><img
+                  hidden
+                  src="img/uhr-tempo.png"
+                  alt="Tempo vier Minuten 50 pro Kilometer. Noch 55 Sekunden im schnellen Abschnitt."
+                />
+              </div>
+            </div>
+          </div>
+          <div class="info">
+            <p class="label">
+              <svg aria-hidden="true"><use href="#bars" /></svg>Unterwegs mit der Apple Watch
+            </p>
+            <h2 id="watchTitle">Ein Blick <em>genügt.</em></h2>
+            <p>
+              Wie läuft’s gerade? Deine Uhr zeigt dir, ob du im richtigen Bereich bist und wie lange der Abschnitt
+              noch dauert.
+            </p>
+            <div class="choose watches" role="group" aria-label="Uhrenanzeige auswählen">
+              <button data-screen="0" aria-pressed="true">Locker</button>
+              <button data-screen="1" aria-pressed="false">Zu schnell</button>
+              <button data-screen="2" aria-pressed="false">Tempo</button>
+            </div>
+            <p class="watchText" id="reading" aria-live="polite">
+              Dein Puls liegt bei 127. Genau richtig für diesen lockeren Abschnitt.
+            </p>
+            <p class="note">
+              Mit der Apple Watch kannst du dein iPhone zu Hause lassen. Du hast keine Uhr? Dann läufst du einfach
+              mit dem iPhone.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="page qa" id="fragen" aria-labelledby="faqTitle">
+        <div>
+          <p class="label">
+            <svg aria-hidden="true"><use href="#bars" /></svg>Gut zu wissen
+          </p>
+          <h2 id="faqTitle">Noch <em>Fragen?</em></h2>
+          <nav class="more" aria-label="Mehr über die App">
+            <a href="training.html" id="kreis">So entsteht dein Plan</a>
+            <a href="funktionen.html" id="kraft">Krafttraining und alle Funktionen</a>
+            <a href="hilfe.html">Zur Hilfe</a>
+          </nav>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Wie entsteht mein erster Laufplan?</summary>
+            <p>
+              Du legst dein Ziel und deine Lauftage fest. Wenn du möchtest, liest die App deine bisherigen Läufe
+              aus Apple Health. Du siehst sofort einen ersten Plan. Ein lockerer Messlauf hilft anschließend, die
+              Tempi genauer auf dich abzustimmen.
+            </p>
+          </details>
+          <details>
+            <summary>Kann ich ganz von vorn anfangen?</summary>
+            <p>
+              Ja. Du wechselst zwischen Laufen und Gehen, bis du 30 Minuten am Stück laufen kannst. Jana oder Marc
+              sagt dir, wann du wechselst. Für den Einstieg brauchst du keinen Messlauf.
+            </p>
+          </details>
+          <details>
+            <summary>Wer entscheidet über mein Training?</summary>
+            <p>
+              Feste Regeln aus Sportwissenschaft und Trainerpraxis berechnen den Plan auf deinem iPhone. Die
+              Quellen kannst du in der App nachlesen. Ein Sprachmodell ändert deinen Plan nicht.
+            </p>
+            <p>
+              Wenn du es erlaubst, berücksichtigt die App Schlaf, Ruhepuls und Herzratenvariabilität aus Apple
+              Health. Eine kurze Nacht allein ändert den Plan noch nicht.
+            </p>
+          </details>
+          <details>
+            <summary>Gibt es auch Krafttraining und Laufstrecken?</summary>
+            <p>
+              Jana zeigt dir 56 Kraftübungen mit und ohne Hanteln. Für deine Läufe kannst du Runden in der Nähe
+              finden oder eigene Strecken zeichnen. Karten lassen sich auch ohne Netz nutzen.
+              <a href="funktionen.html#kraft">Zu den Übungen und Funktionen</a>
+            </p>
+          </details>
+          <details>
+            <summary>Wo bleiben meine Trainingsdaten?</summary>
+            <p>
+              Plan und Tagebuch liegen auf deinem iPhone, deine Läufe in Apple Health. Du brauchst kein Konto. Die
+              App hat keine Werbung und kein Tracking. Wetter, Karten und das Teilen von Läufen sind optional.
+              Welche Daten diese Funktionen nutzen, steht im <a href="datenschutz.html">Datenschutz</a>.
+            </p>
+          </details>
+          <details>
+            <summary>Was passiert, wenn ich eine Woche ausfalle?</summary>
+            <p>
+              Nichts Schlimmes. Der Plan bestraft dich nicht und lässt dich nichts nachholen. Je nachdem, wie lange
+              du weg warst, steigt ihr ruhiger wieder ein, und dann geht es weiter.
+            </p>
+          </details>
+          <details>
+            <summary>Kann ich bei Beschwerden einfach weiterlaufen?</summary>
+            <p>
+              Bitte nicht. Sobald du in der App Schmerzen oder Warnzeichen meldest, pausiert sie dein Training und
+              rät dir, das ärztlich abklären zu lassen. Die App gibt Trainingsempfehlungen und stellt keine
+              Diagnosen. Bei Vorerkrankungen sprich vorher mit deiner Ärztin oder deinem Arzt.
+            </p>
+          </details>
+          <details>
+            <summary>Was kostet die App?</summary>
+            <p>
+              Die Beta ist kostenlos. Auch nach dem Start ist dein erster Lauf kostenlos. Brichst du ihn früh ab,
+              hast du bis zu drei Versuche. Die weiteren Preise findest du zum Start im App Store.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section class="beta" id="testen" data-geraet="computer" aria-labelledby="betaTitle">
+        <div class="page betaGrid">
+          <div>
+            <p class="label">
+              <svg aria-hidden="true"><use href="#bars" /></svg>Beta über Apple TestFlight
+            </p>
+            <h2 id="betaTitle">Läufst du <em>mit?</em></h2>
+            <p id="warteliste">
+              Die kostenlose Beta startet in Kürze. Trag dich ein, dann schicken wir dir den Link zu Apples
+              TestFlight, sobald es losgeht.
+            </p>
+            <p class="need">
+              Du brauchst ein iPhone mit iOS 26 oder neuer. Eine Apple Watch und ein Brustgurt sind optional.
+            </p>
+          </div>
+          <div class="eintragen testen">
+            <div class="fuer" data-fuer="android">
+              <p class="nurios">
+                <strong>One Run Ahead gibt es nur fürs iPhone.</strong>
+                <span
+                  >Die App braucht iOS 26 und arbeitet eng mit Apple Health und der Apple Watch zusammen. Für
+                  Android gibt es sie nicht.</span
+                >
+              </p>
+            </div>
+            <form
+              method="post"
+              class="spaeter"
+              id="wl-form"
+              novalidate
+              data-ziel="https://c17c3acd.sibforms.com/serve/MUIFAHMZOcV7HkpBIMYLOY9ZqiF-hSzxNkCcEhrZaFLDFOMPHTHx8_wijjD7IEps47UMNwS0AfxyGdog8ipLkPeEzLwuHfmfi7oqk7W7AMX0vzvWLr6jsgPNMhtDhhbEgWazL9Psl9bPco9EVsz1E-DacF6eWHZnmrbkRslfvdtrD2vrBF_IwfsyPewAdkY7mvAwIKEB9PkYR0RhOg=="
+            >
+              <p class="spaeter-titel">
+                <strong
+                  data-text-iphone="Sag mir Bescheid"
+                  data-text-computer="Sag mir Bescheid"
+                  data-text-android="Sollen wir dir Bescheid sagen?"
+                  >Sag mir Bescheid</strong
+                >
+                Wir schreiben dir, sobald die Beta offen ist und wenn die App im App Store steht. Sonst nichts.
+              </p>
+              <label class="feld" for="wl-mail"
+                >E-Mail<input
+                  type="email"
+                  id="wl-mail"
+                  name="mail"
+                  autocomplete="email"
+                  required
+                  placeholder="du@beispiel.de"
+              /></label>
+              <label class="haken" for="wl-ok"
+                ><input type="checkbox" id="wl-ok" name="ok" required /><span
+                  >Ich bin einverstanden, dass meine Adresse dafür gespeichert wird. Abmelden geht jederzeit.
+                  <a href="datenschutz.html">Datenschutz</a></span
+                ></label
+              >
+              <button type="submit" class="btn" disabled>Bescheid geben</button>
+              <p class="meldung" id="wl-meldung" role="status" aria-live="polite"></p>
+            </form>
+            <noscript>Zum Eintragen in die Beta-Liste brauchst du JavaScript.</noscript>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="page">
+      <div class="last">
+        <a class="logo" href="#oben"><img src="img/zeichen.svg" width="38" height="38" alt="" />One Run Ahead</a>
+        <nav aria-label="Weitere Informationen">
+          <a href="hilfe.html">Hilfe</a><a href="datenschutz.html">Datenschutz</a
+          ><a href="impressum.html">Impressum</a>
+        </nav>
+      </div>
+      <p class="note">
+        Eine App von <a href="https://leotio.com/de/studios/">Leotio Studios</a>. Die App gibt
+        Trainingsempfehlungen und ersetzt keine ärztliche Beratung.
+      </p>
+    </footer>
+  </body>
+</html>

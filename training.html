@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="de" data-coach="marc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>So entsteht dein Trainingsplan · One Run Ahead</title>
+<meta name="description" content="Vom ersten Ziel bis zum Wochenrückblick. So planen Marc und Jana dein Lauftraining auf dem iPhone und berücksichtigen dein Tempo, deine Lauftage und deine Erholung.">
+<link rel="canonical" href="https://onerunahead.com/training.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="One Run Ahead">
+<meta property="og:title" content="So entsteht dein Trainingsplan · One Run Ahead">
+<meta property="og:description" content="Vom ersten Ziel bis zum Wochenrückblick. So planen Marc und Jana dein Lauftraining auf dem iPhone und berücksichtigen dein Tempo, deine Lauftage und deine Erholung.">
+<meta property="og:url" content="https://onerunahead.com/training.html">
+<meta property="og:locale" content="de_DE">
+<meta property="og:image" content="https://onerunahead.com/img/fluss.jpg">
+<meta property="og:image:alt" content="Ein Läufer auf einem Uferweg im Morgenlicht.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="icon-256.jpg">
+<link rel="icon" href="img/zeichen.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<style>
+  main.start > section:first-child { padding-top: clamp(32px, 5vw, 72px); }
+  h1 { font-size: clamp(2.5rem, 7vw, 5rem); }
+  main { overflow-wrap: anywhere; }
+  .kopfzeile a { font-size: 1rem; font-weight: 600; }
+  .weiter { padding-block: clamp(40px, 6vw, 80px); }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition: none !important; animation: none !important; }
+    .pille:hover::after, .register > div:hover .mini { transform: none; }
+  }
+  .tafeln h2 { font-size: clamp(1.75rem, 3.2vw, 2.75rem); font-stretch: 80%; }
+  #rundbahn[hidden] + .tafeln { position: static; width: auto; height: auto; display: grid; gap: 36px; }
+  @media (max-width: 599px) {
+    .stationen li:last-child span { margin-left: 22px; }
+  }
+  @media (max-width: 430px) {
+    .tafeln .geraet { width: 25vw; }
+    .tafeln article { gap: 16px; }
+    .stationen span { padding-inline: 5px; font-size: .75rem; }
+  }
+</style>
+</head>
+<body>
+<header class="kopf"><div class="breit">
+  <a class="marke" href="./" aria-label="One Run Ahead – Startseite"><img class="zeichen-hell" src="img/zeichen.svg" alt=""><img class="zeichen-dunkel" src="img/zeichen-hell.svg" alt=""><span lang="en"><b>One Run Ahead</b></span></a>
+  <nav aria-label="Hauptnavigation"><a href="funktionen.html">Funktionen</a><a class="pille" href="./#testen">Beta</a></nav>
+</div></header>
+<main class="start">
+
+  <section class="kreis" id="kreis">
+    <div class="breit">
+      <div class="kopfzeile zwei">
+        <p class="marke-klein">Dein Lauftraining</p>
+        <h1>Dein Plan in <em class="k">fünf Schritten.</em></h1>
+        <p>Du legst dein Ziel und deine Lauftage fest. Marc oder Jana begleitet dich. Aus deinen Läufen und deinem Rückblick entsteht die nächste Woche.<br><a href="#wissenschaft">Wie die App dein Training berechnet</a></p>
+      </div>
+      <div class="kreisraster">
+        <div class="runde gross" id="rundbahn" hidden>
+          <div class="spur"><span class="feld"></span></div>
+          <svg aria-hidden="true"><path id="o-fort"/></svg>
+          <div class="mitte" aria-hidden="true"><span class="nr" id="k-nr">1</span><span class="von">von 5</span></div>
+          <ol class="stationen" aria-label="Schritt auswählen">
+            <li><button type="button" aria-pressed="true" data-k="0" aria-controls="schritt-1"><b>1</b><span>Ziel</span></button></li>
+            <li><button type="button" aria-pressed="false" data-k="1" aria-controls="schritt-2"><b>2</b><span>Plan</span></button></li>
+            <li><button type="button" aria-pressed="false" data-k="2" aria-controls="schritt-3"><b>3</b><span>Messlauf</span></button></li>
+            <li><button type="button" aria-pressed="false" data-k="3" aria-controls="schritt-4"><b>4</b><span>Lauf</span></button></li>
+            <li><button type="button" aria-pressed="false" data-k="4" aria-controls="schritt-5"><b>5</b><span>Rückblick</span></button></li>
+          </ol>
+        </div>
+        <div class="tafeln" aria-live="polite" aria-atomic="true">
+          <article id="schritt-1" data-k="0"><div class="geraet zeichen" role="img" aria-label="Zeichnung: eine Auswahl von Zielen, eines ist gewählt."><svg viewBox="0 0 100 210" aria-hidden="true"><rect x="38" y="9" width="24" height="6" rx="3" class="z-insel"/><rect x="14" y="34" width="28" height="5" rx="2.5" class="z-t"/><rect x="14" y="46" width="44" height="9" rx="4.5" class="z-d"/><rect x="12" y="72" width="76" height="24" rx="12" class="z-feld"/><rect x="12" y="104" width="76" height="24" rx="12" class="z-voll"/><path d="M71 116l4 4 7-8" class="z-haken"/><rect x="24" y="113" width="30" height="6" rx="3" class="z-hell"/><rect x="24" y="81" width="24" height="6" rx="3" class="z-m"/><rect x="12" y="136" width="76" height="24" rx="12" class="z-feld"/><rect x="24" y="145" width="36" height="6" rx="3" class="z-m"/><rect x="12" y="168" width="76" height="24" rx="12" class="z-feld"/><rect x="24" y="177" width="20" height="6" rx="3" class="z-m"/></svg></div><div><span class="schritt">Schritt 1 von 5</span><h2>Dein Ziel</h2><p>Die ersten 30 Minuten am Stück, 10 Kilometer, Marathon oder einfach dranbleiben. Du sagst, wofür du läufst und an welchen Tagen du Zeit hast.</p></div></article>
+          <article id="schritt-2" data-k="1"><div class="geraet zeichen" role="img" aria-label="Zeichnung: eine Woche als Säulen, kurze und lange Läufe."><svg viewBox="0 0 100 210" aria-hidden="true"><rect x="38" y="9" width="24" height="6" rx="3" class="z-insel"/><rect x="14" y="34" width="30" height="5" rx="2.5" class="z-t"/><rect x="14" y="46" width="48" height="9" rx="4.5" class="z-d"/><circle cx="16" cy="160" r="3" class="z-m"/><rect x="23" y="118" width="10" height="45" rx="5" class="z-rosa"/><circle cx="38" cy="160" r="3" class="z-m"/><rect x="43" y="104" width="10" height="59" rx="5" class="z-voll"/><circle cx="58" cy="160" r="3" class="z-m"/><rect x="63" y="128" width="10" height="35" rx="5" class="z-rosa"/><rect x="77" y="78" width="10" height="85" rx="5" class="z-d"/><rect x="14" y="178" width="72" height="5" rx="2.5" class="z-m"/><rect x="14" y="188" width="40" height="5" rx="2.5" class="z-m"/></svg></div><div><span class="schritt">Schritt 2 von 5</span><h2>Dein erster Plan</h2><p>Schon vor dem ersten Lauf siehst du einen vorläufigen Plan. Wenn du magst, liest dein Coach dafür deine bisherigen Läufe aus Apple Health.</p></div></article>
+          <article id="schritt-3" data-k="2"><div class="geraet zeichen" role="img" aria-label="Zeichnung: Der Puls steigt beim Antraben, bleibt im lockeren Teil ruhig und fällt beim Auslaufen. Eine Sprechblase mit Haken steht für den Sprechtest, ein Herz für die Daten aus Apple Health."><svg viewBox="0 0 100 210" aria-hidden="true"><rect x="38" y="9" width="24" height="6" rx="3" class="z-insel"/><rect x="14" y="34" width="34" height="5" rx="2.5" class="z-t"/><rect x="14" y="46" width="52" height="9" rx="4.5" class="z-d"/><path d="M38 78a8 8 0 0 1 8-8h22a8 8 0 0 1 8 8v12a8 8 0 0 1-8 8H56l-8 7 1-8a8 8 0 0 1-11-7Z" class="z-feld"/><path d="M51 84l4 4 8-9" class="z-hakend" style="stroke-width:3"/><path d="M14 158c8 0 10-34 20-36h36c10 2 10 24 16 26" class="z-linie"/><circle cx="52" cy="122" r="6" class="z-voll" style="stroke:#FBF3E7;stroke-width:2.5"/><rect x="12" y="170" width="76" height="26" rx="13" class="z-feld"/><path d="M26 190c-4-3.500-8-6-8-10.500a4.300 4.300 0 0 1 8-2.200 4.300 4.300 0 0 1 8 2.200c0 4.500-4 7-8 10.500Z" class="z-voll"/><rect x="42" y="177" width="36" height="4.500" rx="2.250" class="z-m2"/><rect x="42" y="186" width="24" height="4.500" rx="2.250" class="z-m2"/></svg></div><div><span class="schritt">Schritt 3 von 5</span><h2>Dein Messlauf</h2><p>Ein lockerer, kostenloser Messlauf hilft deinem Coach, dein Tempo festzulegen. Wenn du gerade erst mit dem Laufen anfängst, überspringst du ihn.</p></div></article>
+          <article id="schritt-4" data-k="3"><div class="geraet zeichen" role="img" aria-label="Zeichnung: Anzeige im Lauf mit Herz und einem fast vollen Ring."><svg viewBox="0 0 100 210" aria-hidden="true"><rect x="38" y="9" width="24" height="6" rx="3" class="z-insel"/><rect width="100" height="210" class="z-gruen"/><rect x="38" y="9" width="24" height="6" rx="3" class="z-insel"/><rect x="14" y="34" width="30" height="5" rx="2.5" class="z-gh"/><circle cx="50" cy="106" r="32" class="z-ringb"/><circle cx="50" cy="106" r="32" class="z-ring" transform="rotate(-90 50 106)"/><path d="M50 118c-7-6-14-10-14-18a7.5 7.5 0 0 1 14-4 7.5 7.5 0 0 1 14 4c0 8-7 12-14 18Z" class="z-herz"/><rect x="14" y="166" width="30" height="10" rx="5" class="z-gw"/><rect x="56" y="166" width="30" height="10" rx="5" class="z-gw"/><rect x="14" y="184" width="20" height="5" rx="2.5" class="z-gh"/><rect x="56" y="184" width="20" height="5" rx="2.5" class="z-gh"/></svg></div><div><span class="schritt">Schritt 4 von 5</span><h2>Dein Lauf</h2><p>Auf dem iPhone oder der Apple Watch hörst du, was als Nächstes kommt und ob dein Tempo passt.</p></div></article>
+          <article id="schritt-5" data-k="4"><div class="geraet zeichen" role="img" aria-label="Zeichnung: eine Sprechblase von Jana, darunter die gelaufene Woche mit Haken."><svg viewBox="0 0 100 210" aria-hidden="true"><rect x="38" y="9" width="24" height="6" rx="3" class="z-insel"/><rect x="14" y="34" width="32" height="5" rx="2.5" class="z-t"/><path d="M14 62a12 12 0 0 1 12-12h48a12 12 0 0 1 12 12v30a12 12 0 0 1-12 12H34l-14 12 2-14a12 12 0 0 1-8-10Z" class="z-voll"/><rect x="26" y="64" width="46" height="6" rx="3" class="z-hell"/><rect x="26" y="77" width="34" height="6" rx="3" class="z-hell"/><rect x="26" y="90" width="22" height="6" rx="3" class="z-hell"/><circle cx="24" cy="142" r="8" class="z-feld"/><path d="M20 142l3 3 5-6" class="z-hakend"/><rect x="40" y="139" width="44" height="6" rx="3" class="z-m"/><circle cx="24" cy="164" r="8" class="z-feld"/><path d="M20 164l3 3 5-6" class="z-hakend"/><rect x="40" y="161" width="32" height="6" rx="3" class="z-m"/><circle cx="24" cy="186" r="8" class="z-feld"/><path d="M20 186l3 3 5-6" class="z-hakend"/><rect x="40" y="183" width="38" height="6" rx="3" class="z-m"/></svg></div><div><span class="schritt">Schritt 5 von 5</span><h2>Der Rückblick</h2><p>Nach dem Lauf und am Ende der Woche schaut ihr zusammen zurück. Was du gelaufen bist und wie es sich angefühlt hat, bestimmt die nächste Woche. Dann beginnt die Runde neu.</p></div></article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="wissenschaft">
+    <div class="breit">
+      <div class="kopfzeile zwei"><p class="marke-klein">Das Fundament</p><h2>Die Wissenschaft <em class="k">dahinter.</em></h2><p>Für jeden Lauf gelten Regeln aus Sportwissenschaft und Trainerpraxis. In der App kannst du zu jeder Regel die Quelle nachlesen.</p></div>
+      <dl class="zahlen">
+        <div><dt>Quellen aus Sportwissenschaft und Trainerpraxis</dt><dd>220+</dd></div>
+        <div><dt>Themen vom Laufeinstieg bis zur Wettkampfvorbereitung</dt><dd>50</dd></div>
+        <div><dt>Pläne zur Probe durchgerechnet</dt><dd>700+</dd></div>
+      </dl>
+      <ul class="saetze" id="prinzipien">
+        <li><h3>Meistens locker</h3><p>Mindestens 80 Prozent deiner Laufzeit plant die App in lockerem Tempo. Dabei kannst du dich noch in ganzen Sätzen unterhalten.</p></li>
+        <li><h3>Zeit in Minuten</h3><p>Für einen lockeren Lauf kannst du zum Beispiel 40 Minuten einplanen. Wie viele Kilometer du dabei schaffst, hängt von deinem Tempo ab.</p></li>
+        <li><h3>Dein eigener Maßstab</h3><p>Wenn du Apple Health freigibst, vergleicht die App Schlaf, Ruhepuls und Herzfrequenzvariabilität (HRV) mit deinen eigenen Normalwerten. Dein Gefühl zählt genauso viel.</p></li>
+        <li><h3>Behutsam steigern</h3><p>Kein Lauf ist mehr als 10 Prozent länger als dein längster der letzten 30 Tage.</p></li>
+        <li><h3>Deine Erholung</h3><p>Eine kurze Nacht ändert noch nichts. Nach zwei kurzen Nächten kann dein Coach vorschlagen, den Tempolauf durch einen lockeren Lauf zu ersetzen. Du entscheidest.</p></li>
+        <li><h3>Auf deinem iPhone</h3><p>Dein iPhone berechnet den Plan nach festen Regeln. Ein Sprachmodell kann dein Training nicht verändern.</p></li>
+      </ul>
+      <p class="ehrlich"><strong>Wie gut sind die Regeln belegt?</strong> Zu jeder Quelle steht in der App, wie stark der Beleg ist. Empfehlungen aus der Trainerpraxis kennzeichnen wir als solche. Wie die einzelnen Regeln zusammenwirken, prüfen wir weiter.</p>
+    </div>
+  </section>
+  <nav class="breit rufe weiter" aria-label="Weiterlesen">
+    <a class="pille" href="./#testen">Zur Beta</a>
+    <a class="zweit" href="funktionen.html">Alle Funktionen</a>
+    <a href="./#uhr">Apple Watch ausprobieren</a>
+    <a href="./">Zur Startseite</a>
+  </nav>
+</main>
+<footer class="fuss"><div class="breit">
+  <nav aria-label="Rechtliches und Hilfe"><a href="datenschutz.html">Datenschutz</a><a href="hilfe.html">Hilfe</a><a href="impressum.html">Impressum</a></nav>
+  <p>Marc und Jana sind erfundene Figuren. Ihre Bilder, Stimmen und Videos sind mit KI erzeugt.</p>
+  <p>One Run Ahead gibt Trainingsempfehlungen und ersetzt keine ärztliche Beratung.</p>
+  <p>Eine App von <a href="https://leotio.com/de/studios/">Leotio Studios</a>.</p>
+  <p class="wortmarke" aria-hidden="true"><span lang="en"><b>One Run Ahead</b></span></p>
+</div></footer>
+<script>
+// Ohne JavaScript bleiben alle fünf Schritte untereinander lesbar.
+(() => {
+  const track = document.getElementById('rundbahn');
+  const line = document.getElementById('o-fort');
+  const buttons = [...track.querySelectorAll('button')];
+  const panels = buttons.map(button => document.getElementById(button.getAttribute('aria-controls')));
+  const number = document.getElementById('k-nr');
+  const start = 0.6;
+  let current = 0;
+  let length = 0;
+
+  function progress() {
+    const distance = current / buttons.length * length;
+    line.style.strokeDasharray = `${distance} ${length - distance}`;
+    line.style.strokeDashoffset = distance - start * length;
+  }
+
+  function draw() {
+    const w = track.offsetWidth, h = track.offsetHeight;
+    const d = w * 0.018, r = h / 2 - d;
+    line.setAttribute('d', `M${h / 2} ${d}H${w - h / 2}A${r} ${r} 0 0 1 ${w - h / 2} ${h - d}H${h / 2}A${r} ${r} 0 0 1 ${h / 2} ${d}Z`);
+    line.style.strokeWidth = d * 2;
+    length = line.getTotalLength();
+    buttons.forEach((button, i) => {
+      const point = line.getPointAtLength(((start - i / buttons.length + 1) % 1) * length);
+      button.parentElement.style.left = point.x + 'px';
+      button.parentElement.style.top = point.y + 'px';
+    });
+    progress();
+  }
+
+  function select(index) {
+    current = index;
+    buttons.forEach((button, i) => {
+      button.setAttribute('aria-pressed', String(i === index));
+      button.classList.toggle('war', i < index);
+      panels[i].hidden = i !== index;
+    });
+    number.textContent = index + 1;
+    progress();
+  }
+
+  // Die Lesenden bestimmen das Tempo, auch bei Tastaturbedienung.
+  buttons.forEach((button, i) => {
+    button.addEventListener('click', () => select(i));
+    button.addEventListener('keydown', event => {
+      const keys = {
+        ArrowRight: (i + 1) % buttons.length, ArrowLeft: (i + buttons.length - 1) % buttons.length,
+        Home: 0, End: buttons.length - 1
+      };
+      if (!Object.hasOwn(keys, event.key)) return;
+      event.preventDefault();
+      buttons[keys[event.key]].focus();
+      select(keys[event.key]);
+    });
+  });
+  track.hidden = false;
+  draw();
+  select(0);
+  if ('ResizeObserver' in window) new ResizeObserver(draw).observe(track);
+  else window.addEventListener('resize', draw);
+})();
+</script>
+</body>
+</html>
