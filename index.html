@@ -143,8 +143,9 @@
       content="Dein Coach denkt einen Lauf voraus. Trainiere mit Jana oder Marc und einem persönlichen Laufplan für dein iPhone, mit oder ohne Apple Watch."
     />
     <link rel="icon" href="img/zeichen.svg" />
-    <link rel="stylesheet" href="start.css?v=watch-stein" />
+    <link rel="stylesheet" href="start.css?v=kraft-uhr-1" />
     <script src="start.js?v=jana" defer></script>
+    <script src="kraft.js?v=1" defer></script>
     <script src="beta.js" defer></script>
   </head>
   <body id="oben">
@@ -211,7 +212,7 @@
         </div>
         <nav id="links" aria-label="Hauptmenü">
           <a href="#plan">Dein Plan</a><a href="#coaches">Jana &amp; Marc</a><a href="#uhr">Apple Watch</a
-          ><a href="#fragen">Fragen</a>
+          ><a href="#kraft">Kraft</a><a href="#fragen">Fragen</a>
         </nav>
         <a href="#testen" class="btn small"
           >Zur Beta <svg class="icon" aria-hidden="true"><use href="#arrow" /></svg
@@ -499,6 +500,62 @@
           </div>
         </div>
       </section>
+      <section class="page strength" id="kraft" aria-labelledby="strengthTitle">
+        <div class="strengthIntro">
+          <p class="label"><svg aria-hidden="true"><use href="#bars" /></svg>Trainieren mit Jana</p>
+          <h2 id="strengthTitle">Kraft fürs <em>Laufen.</em></h2>
+          <p>
+            Jana zeigt dir auf dem iPhone 56 Übungen mit und ohne Hanteln. Auf Wunsch zählt die Kamera
+            deine Wiederholungen mit.
+          </p>
+        </div>
+        <figure class="strengthDemo">
+          <div class="squat">
+            <div class="squatClip">
+              <video
+                width="480" height="640" muted loop playsinline controls preload="none"
+                poster="img/kraft-kniebeuge.jpg" src="img/kraft-kniebeuge.mp4"
+                aria-label="Jana zeigt eine Kniebeuge. Das Video ist KI-generiert und hat keinen Ton."
+              ></video>
+              <button type="button" hidden id="squatToggle" aria-label="Kniebeuge abspielen">
+                <svg class="icon" aria-hidden="true"><use href="#play" /></svg>
+              </button>
+            </div>
+            <div class="device">
+              <div class="case">
+                <i></i><b></b>
+                <div class="lift" role="group" aria-label="Kniebeuge auf der Apple Watch" aria-describedby="liftHint">
+                  <img id="liftScreen" src="img/kraft-uhr/satz1.png" width="416" height="496"
+                       alt="Kniebeuge, erster von zwei Sätzen. Ziel sind zwölf Wiederholungen." />
+                  <video hidden id="liftRest" muted playsinline preload="none" aria-label="Pause vor dem zweiten Satz"
+                         poster="img/kraft-uhr/pause.png" src="img/kraft-uhr/pause.mp4"></video>
+                  <input hidden id="liftWheel" type="range" min="10" max="14" value="12" step="1"
+                         aria-label="Wiederholungen" aria-orientation="vertical" />
+                  <button type="button" hidden id="liftExtra" aria-label="30 Sekunden länger"></button>
+                  <button type="button" hidden id="liftNext" aria-label="Fertig"></button>
+                  <div class="liftFeedback" hidden role="group" aria-label="Wie viele hättest du noch geschafft?">
+                    <button type="button" aria-label="Keine oder eine"></button>
+                    <button type="button" aria-label="Zwei bis drei"></button>
+                    <button type="button" aria-label="Vier oder mehr"></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <figcaption>
+            <strong>Watch-Demo</strong> · <span id="liftHint" aria-live="polite">Kniebeuge mit Jana</span>
+            <button type="button" id="liftReset" hidden>Noch mal</button>
+          </figcaption>
+        </figure>
+        <div class="strengthDetail">
+          <h3>Mit der Apple Watch</h3>
+          <p>
+            Mit der Krone trägst du nach jedem Satz die Wiederholungen ein, bei Hantelübungen auch das Gewicht.
+            Dann zählt die Uhr deine Pause herunter.
+          </p>
+          <a class="btn" href="#testen">Zur kostenlosen Beta <svg class="icon" aria-hidden="true"><use href="#arrow" /></svg></a>
+        </div>
+      </section>
       <section class="page qa" id="fragen" aria-labelledby="faqTitle">
         <div>
           <p class="label">
@@ -507,7 +564,7 @@
           <h2 id="faqTitle">Noch <em>Fragen?</em></h2>
           <nav class="more" aria-label="Mehr über die App">
             <a href="training.html" id="kreis">So entsteht dein Plan</a>
-            <a href="funktionen.html" id="kraft">Krafttraining und alle Funktionen</a>
+            <a href="funktionen.html">Krafttraining und alle Funktionen</a>
             <a href="hilfe.html">Zur Hilfe</a>
           </nav>
         </div>
