@@ -143,13 +143,20 @@
       content="Dein Coach denkt einen Lauf voraus. Trainiere mit Jana oder Marc und einem persönlichen Laufplan für dein iPhone, mit oder ohne Apple Watch."
     />
     <link rel="icon" href="img/zeichen.svg" />
-    <link rel="stylesheet" href="start.css?v=jana" />
+    <link rel="stylesheet" href="start.css?v=coachfarben" />
     <script src="start.js?v=jana" defer></script>
     <script src="beta.js" defer></script>
   </head>
   <body id="oben">
     <svg width="0" height="0" aria-hidden="true" focusable="false" style="position: absolute">
       <defs>
+        <symbol id="zeichen" viewBox="0 0 100 100" fill="currentColor">
+          <path d="M23.3 68L20.33 90.9A1.7 1.7 0 0 0 23.05 92.35L49 72z" />
+          <path d="M36 13H64a30 30 0 0 1 0 60H36a30 30 0 0 1 0 -60z" />
+          <path fill="var(--paper)" fill-rule="evenodd" d="M36 19.8H64a23.2 23.2 0 0 1 0 46.4H36a23.2 23.2 0 0 1 0 -46.4zM36 23.2H64a19.8 19.8 0 0 1 0 39.6H36a19.8 19.8 0 0 1 0 -39.6z" />
+          <path fill="var(--paper)" d="M36 30H64a13 13 0 0 1 0 26H36a13 13 0 0 1 0 -26z" />
+          <path d="M35.00 50.68L36.75 43.68A3.4 3.4 0 0 1 43.34 45.32L41.60 52.32A3.4 3.4 0 0 1 35.00 50.68zM45.20 50.68L48.07 39.18A3.4 3.4 0 0 1 54.67 40.82L51.80 52.32A3.4 3.4 0 0 1 45.20 50.68zM55.40 50.68L59.39 34.68A3.4 3.4 0 0 1 65.99 36.32L62.00 52.32A3.4 3.4 0 0 1 55.40 50.68z" />
+        </symbol>
         <symbol id="arrow" viewBox="0 0 24 24">
           <path
             d="M3.5 12h16M13 5l7 7-7 7"
@@ -194,7 +201,7 @@
     <header>
       <div class="page top">
         <a class="logo" href="#oben" aria-label="One Run Ahead – Seitenanfang"
-          ><img src="img/zeichen.svg" width="46" height="46" alt="" />One Run Ahead</a
+          ><svg width="46" height="46" aria-hidden="true"><use href="#zeichen" /></svg>One Run Ahead</a
         >
         <div id="kopfbahn">
           <div class="straight" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -646,7 +653,7 @@
     </main>
     <footer class="page">
       <div class="last">
-        <a class="logo" href="#oben"><img src="img/zeichen.svg" width="38" height="38" alt="" />One Run Ahead</a>
+        <a class="logo" href="#oben"><svg width="38" height="38" aria-hidden="true"><use href="#zeichen" /></svg>One Run Ahead</a>
         <nav aria-label="Weitere Informationen">
           <a href="hilfe.html">Hilfe</a><a href="datenschutz.html">Datenschutz</a
           ><a href="impressum.html">Impressum</a>
