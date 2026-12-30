@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de" class="no-js">
+<html lang="de" class="no-js" data-coach="jana">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
@@ -21,7 +21,7 @@
     <meta property="og:image:height" content="825" />
     <meta property="og:image:alt" content="One Run Ahead – Läuferin am Fluss im Morgenlicht" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="apple-touch-icon" href="icon-256.jpg" />
+    <link rel="apple-touch-icon" href="img/app-icon.png" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -143,8 +143,8 @@
       content="Dein Coach denkt einen Lauf voraus. Trainiere mit Jana oder Marc und einem persönlichen Laufplan für dein iPhone, mit oder ohne Apple Watch."
     />
     <link rel="icon" href="img/zeichen.svg" />
-    <link rel="stylesheet" href="start.css?v=kopf" />
-    <script src="start.js?v=kopf" defer></script>
+    <link rel="stylesheet" href="start.css?v=jana" />
+    <script src="start.js?v=jana" defer></script>
     <script src="beta.js" defer></script>
   </head>
   <body id="oben">
@@ -248,14 +248,14 @@
               />
             </div>
             <svg class="track" viewBox="0 0 640 455" aria-hidden="true">
-              <path fill="var(--pine)" d="M95 448L126 358 215 379Z" />
+              <path fill="var(--track)" d="M95 448L126 358 215 379Z" />
               <rect
                 x="20"
                 y="20"
                 width="600"
                 height="363"
                 rx="181.5"
-                stroke="var(--pine)"
+                stroke="var(--track)"
                 stroke-width="38"
                 fill="none"
               />
@@ -286,7 +286,7 @@
                 d="M201.5 383H438.5A181.5 181.5 0 0 0 438.5 20H201.5A181.5 181.5 0 0 0 201.5 383Z"
                 fill="none"
               />
-              <g id="dots" stroke="var(--pine)" stroke-width="3">
+              <g id="dots" stroke="var(--track)" stroke-width="3">
                 <circle cx="162" cy="379" r="9.5" fill="#99dfb4" />
                 <circle cx="212" cy="383" r="9.5" fill="#faf5df" />
                 <circle cx="273" cy="383" r="10" fill="#ff9067" />
@@ -382,7 +382,7 @@
             begleitet.
           </p>
         </div>
-        <div class="pair">
+        <div class="pair" role="group" aria-labelledby="coachTitle">
           <article class="profile">
             <figure class="clip">
               <video
@@ -399,7 +399,11 @@
               </button>
             </figure>
             <div>
-              <h3>Jana</h3>
+              <h3>
+                <button type="button" class="wahl" aria-pressed="true" data-name="Jana" disabled>
+                  <svg class="line" aria-hidden="true"><use href="#tick" /></svg>Jana
+                </button>
+              </h3>
               <p class="fine">Zugewandt und klar</p>
               <blockquote id="qJana">
                 „Ich bin Jana. Bei mir musst du nichts nachholen und nichts beweisen. Wir schauen jeden Tag, was
@@ -424,7 +428,11 @@
               </button>
             </figure>
             <div>
-              <h3>Marc</h3>
+              <h3>
+                <button type="button" class="wahl" aria-pressed="false" data-name="Marc" disabled>
+                  <svg class="line" aria-hidden="true"><use href="#tick" /></svg>Marc
+                </button>
+              </h3>
               <p class="fine">Ruhig und auf den Punkt</p>
               <blockquote id="qMarc">
                 „Ich bin Marc. Du sagst mir dein Ziel, ich baue den Weg dahin. Und wenn deine Woche anders läuft,

@@ -25,15 +25,21 @@
   --long-run: #194b38;
   --warm-run: #a77136;
   --ink: #27211b;
-  --green: #225741;
-  --pine: #194b38;
-  --dark: #113f30;
+  --brand: #ae4028;
+  --action: var(--brand);
+  --track: #c8553d;
+  --dark: #6a2d20;
+  --soft: #ffd1b7;
+  --panel-text: #ffede1;
+  --panel-line: #da9985;
+  --wrist: #f6e3d6;
+  --wrist-track: #cc8469;
+  --wrist-line: #9c6553;
+  --wrist-divider: #dbbda7;
   --orange: #b44628;
   --accent: #feaa80;
   --paper: #fbf4e8;
   --light: #fffaf0;
-  --leaf: #bce9c7;
-  --faint: #e4ecdc;
   --line: #d8cebc;
   --muted: #665d52;
   --head: Bricolage, Arial, sans-serif;
@@ -45,6 +51,19 @@
   scroll-behavior: smooth;
   --scroll-gap: calc(var(--head-height, 90px) + var(--spur, 0px) + 8px);
   -webkit-font-smoothing: antialiased;
+}
+/* Die Wahl betrifft die Seite. Das Zeichen und die Farben der Laufarten bleiben gleich. */
+:root[data-coach='marc'] {
+  --action: #24543f;
+  --track: #2f6b50;
+  --dark: #113f30;
+  --soft: #bce9c7;
+  --panel-text: #e8f4e5;
+  --panel-line: #92afa0;
+  --wrist: #e5ecdc;
+  --wrist-track: #85a88a;
+  --wrist-line: #6a9074;
+  --wrist-divider: #becfb9;
 }
 * {
   box-sizing: border-box;
@@ -146,7 +165,7 @@ header.angedockt #kopfbahn {
   position: relative;
   height: 42px;
   overflow: hidden;
-  background: linear-gradient(var(--pine), var(--pine)) bottom / 100% 2px no-repeat;
+  background: linear-gradient(var(--track), var(--track)) bottom / 100% 2px no-repeat;
   -webkit-mask-image: linear-gradient(to right, transparent, black 16px, black calc(100% - 16px), transparent);
   mask-image: linear-gradient(to right, transparent, black 16px, black calc(100% - 16px), transparent);
 }
@@ -164,7 +183,7 @@ header.angedockt #kopfbahn {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: var(--pine);
+  background: var(--long-run);
 }
 .straight i:nth-child(2) {
   background: var(--warm-run);
@@ -183,11 +202,11 @@ header.angedockt #kopfbahn {
   border-radius: 50%;
   display: grid;
   place-items: center;
-  color: var(--pine);
+  color: var(--action);
   font-size: 15px;
 }
 #head-toggle:hover {
-  background: color-mix(in srgb, var(--pine) 9%, transparent);
+  background: color-mix(in srgb, var(--action) 9%, transparent);
 }
 @media (min-width: 1051px) {
   .top .btn {
@@ -256,7 +275,7 @@ header.angedockt #kopfbahn {
   align-items: center;
 }
 .logo {
-  color: var(--pine);
+  color: var(--brand);
   font: 790 clamp(1.23rem, 1.9vw, 1.72rem) / 1 var(--head);
   letter-spacing: -0.05em;
   gap: 0.32em;
@@ -292,10 +311,10 @@ header.angedockt #kopfbahn {
   text-decoration: underline;
   text-decoration-thickness: 1.5px;
   text-underline-offset: 5px;
-  color: var(--green);
+  color: var(--action);
 }
 .btn {
-  background: var(--pine);
+  background: var(--action);
   color: var(--light);
   font-weight: 650;
   gap: 1em;
@@ -307,7 +326,7 @@ header.angedockt #kopfbahn {
   width: fit-content;
 }
 .btn:hover {
-  background: #30654c;
+  background: var(--dark);
 }
 .icon,
 .line {
@@ -365,11 +384,10 @@ header.angedockt #kopfbahn {
   letter-spacing: 0.111em;
   text-transform: uppercase;
   gap: 12px;
-  color: var(--pine);
+  color: var(--action);
   line-height: 1.4;
 }
 .label svg {
-  color: var(--orange);
   width: 1.7em;
   height: 1.5em;
 }
@@ -390,7 +408,7 @@ h1 {
   margin-top: 4.7cqw;
 }
 em {
-  color: #236347;
+  color: var(--action);
   font: italic 560 1em/1.09 var(--italic);
   letter-spacing: -0.05em;
 }
@@ -425,7 +443,7 @@ h2 em {
   font-size: 0.92em;
   line-height: 1.25;
   font-weight: 650;
-  color: var(--pine);
+  color: var(--action);
 }
 .duo img {
   object-fit: cover;
@@ -476,7 +494,7 @@ h2 em {
   transform: translateY(-50%);
   left: 29%;
   font-size: clamp(14px, 3.1cqw, 20px);
-  color: var(--pine);
+  color: var(--action);
   width: 44px;
   height: 44px;
   border-radius: 50%;
@@ -606,11 +624,11 @@ header.angedockt + main #run-toggle {
 }
 .week em,
 .beta em {
-  color: var(--leaf);
+  color: var(--soft);
 }
 .week .label,
 .beta .label {
-  color: var(--leaf);
+  color: var(--soft);
 }
 .week .label svg,
 .beta .label svg {
@@ -629,7 +647,7 @@ header.angedockt + main #run-toggle {
   margin: 1.32em 0;
   line-height: 1.5;
   font-size: clamp(1rem, 3.75cqw, 1.19rem);
-  color: #e8f4e5;
+  color: var(--panel-text);
 }
 .choose,
 .decide {
@@ -644,7 +662,7 @@ header.angedockt + main #run-toggle {
   gap: 0.55em;
   border-radius: 34px;
   padding: 0.71em 1.04em;
-  border: 1px solid #92afa0;
+  border: 1px solid var(--panel-line);
   font-size: 0.94rem;
   font-weight: 600;
   line-height: 1.3;
@@ -676,7 +694,7 @@ header.angedockt + main #run-toggle {
 .chartHead h3 {
   font-size: clamp(1.12rem, 4.1cqw, 1.62rem);
   letter-spacing: -0.035em;
-  color: var(--pine);
+  color: var(--action);
 }
 .chartHead span {
   font-size: 0.85rem;
@@ -801,16 +819,16 @@ header.angedockt + main #run-toggle {
   min-height: 42px;
 }
 .decide button {
-  border-color: var(--pine);
-  color: var(--pine);
+  border-color: var(--action);
+  color: var(--action);
   font-size: 0.85rem;
 }
 .decide button:first-child {
   color: var(--light);
-  background: var(--pine);
+  background: var(--action);
 }
 .decide button:hover {
-  background: var(--green);
+  background: var(--dark);
   color: white;
 }
 .coaches {
@@ -851,6 +869,7 @@ header.angedockt + main #run-toggle {
 .clip {
   aspect-ratio: 3/4;
   position: relative;
+  border-radius: 200px 200px 24px 24px;
 }
 .clip video {
   cursor: pointer;
@@ -859,7 +878,7 @@ header.angedockt + main #run-toggle {
   object-fit: cover;
   position: absolute;
   inset: 0;
-  border-radius: 200px 200px 24px 24px;
+  border-radius: inherit;
 }
 .voice {
   position: absolute;
@@ -868,7 +887,7 @@ header.angedockt + main #run-toggle {
   display: grid;
   place-items: center;
   background: var(--paper);
-  color: var(--pine);
+  color: var(--action);
   width: clamp(40px, 10cqw, 63px);
   aspect-ratio: 1;
   border-radius: 50%;
@@ -883,11 +902,54 @@ header.angedockt + main #run-toggle {
 }
 .profile h3 {
   font-size: clamp(2rem, 8.7cqw, 3.8rem);
+  display: flex;
+}
+.wahl {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  min-height: 44px;
+  padding: 0.23em 0.65em 0.24em 0.55em;
+  border: 1px solid #9b8978;
+  border-radius: 99px;
+  font: 720 clamp(1.38rem, 5.2cqw, 2rem) / 1 var(--head);
+  letter-spacing: -0.04em;
+}
+.wahl svg {
+  width: 0.74em;
+  height: 0.74em;
+  border-radius: 50%;
+  border: 1.5px solid #9b8978;
+  stroke: transparent;
+  stroke-width: 3;
+}
+.wahl:hover, .wahl[aria-pressed='true'] {
+  border-color: var(--action);
+}
+.wahl[aria-pressed='true'] {
+  background: var(--action);
+  color: var(--light);
+}
+.wahl[aria-pressed='true'] svg {
+  background: var(--paper);
+  border-color: transparent;
+  stroke: var(--action);
+}
+.profile:has(.wahl[aria-pressed='true']) .clip {
+  box-shadow: 0 0 0 3px var(--paper), 0 0 0 6px var(--track);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .wahl, .clip, .fine, .voice, .sound, .week, .wrist, .beta, .label, em {
+    transition: color 0.22s, background-color 0.22s, border-color 0.22s, box-shadow 0.22s;
+  }
+  .track > path, .track > rect, .track #dots {
+    transition: fill 0.22s, stroke 0.22s;
+  }
 }
 .fine {
   font-size: clamp(0.85rem, 2.95cqw, 1.03rem);
   margin: 0.35em 0 1.15em;
-  color: var(--green);
+  color: var(--action);
   font-weight: 620;
   letter-spacing: -0.01em;
 }
@@ -897,9 +959,10 @@ blockquote {
 }
 .sound {
   display: flex;
-  align-items: baseline;
+  align-items: center;
+  min-height: 44px;
   gap: 12px;
-  color: var(--pine);
+  color: var(--action);
   font-weight: 650;
   font-size: 0.95rem;
   margin-top: 1.2em;
@@ -918,7 +981,7 @@ blockquote {
   max-width: 90ch;
 }
 .wrist {
-  background: #e5ecdc;
+  background: var(--wrist);
 }
 .wristGrid {
   grid-template-columns: 47% 47%;
@@ -936,7 +999,7 @@ blockquote {
 }
 .mock svg {
   width: 100%;
-  color: #85a88a;
+  color: var(--wrist-track);
   position: absolute;
 }
 .mock .device {
@@ -958,26 +1021,26 @@ blockquote {
   margin-block: 1.6rem 1.05rem;
 }
 .watches button {
-  color: var(--pine);
-  border-color: #6a9074;
+  color: var(--action);
+  border-color: var(--wrist-line);
 }
 .watches button[aria-pressed='true'] {
-  background: var(--pine);
+  background: var(--action);
   color: var(--light);
-  border-color: var(--pine);
+  border-color: var(--action);
 }
 .watches button:hover {
   border-color: var(--dark);
 }
 .watchText {
   font-weight: 620;
-  color: var(--pine);
+  color: var(--action);
 }
 .info .note {
-  border-top: 1px solid #becfb9;
+  border-top: 1px solid var(--wrist-divider);
   padding-top: 1.2em;
   margin-top: 1.5em;
-  color: #435148;
+  color: var(--muted);
 }
 .qa {
   align-items: start;
@@ -1010,7 +1073,7 @@ blockquote {
 .faq summary::after {
   content: '+';
   font: 500 1.45em/1 var(--body);
-  color: var(--green);
+  color: var(--action);
 }
 .faq details[open] summary::after {
   content: '−';
@@ -1025,11 +1088,11 @@ blockquote {
 }
 .light {
   background: var(--light);
-  color: var(--pine);
+  color: var(--action);
   margin-top: 1.6rem;
 }
 .light:hover {
-  background: var(--leaf);
+  background: var(--soft);
 }
 .last {
   padding: 36px 0 22px;
@@ -1167,7 +1230,7 @@ footer .note {
     margin-right: -7px;
   }
   #menu span {
-    background: var(--pine);
+    background: var(--action);
     width: 21px;
     height: 2px;
     transition: transform 0.23s;
@@ -1339,8 +1402,6 @@ footer .note {
   }
   .clip {
     margin-top: 3px;
-  }
-  .clip video {
     border-radius: 200px 200px 18px 18px;
   }
   .profile h3 {
@@ -1363,7 +1424,7 @@ footer .note {
   .voice {
     bottom: 8px;
     left: 8px;
-    width: 36px;
+    width: 44px;
   }
   .coaches .note {
     text-align: left;
@@ -1455,7 +1516,7 @@ footer .note {
 }
 .rules {
   margin-top: 1.55em;
-  color: #e8f4e5;
+  color: var(--panel-text);
   max-width: 45ch;
   font-size: 0.92rem;
 }
@@ -1465,14 +1526,14 @@ footer .note {
   list-style: none;
   text-underline-offset: 4px;
   text-decoration: underline;
-  text-decoration-color: #cfe4c8aa;
+  text-decoration-color: var(--panel-line);
 }
 .rules summary::-webkit-details-marker {
   display: none;
 }
 .rules summary:before {
   content: '＋';
-  color: var(--leaf);
+  color: var(--soft);
   display: inline-block;
   margin-right: 6px;
 }
@@ -1525,7 +1586,7 @@ main :is(section[id], a, button, input, summary) {
   justify-items: start;
   gap: 1rem;
   margin-top: 1.75rem;
-  color: var(--pine);
+  color: var(--action);
   font-weight: 620;
 }
 .more a:after {
@@ -1537,7 +1598,7 @@ main :is(section[id], a, button, input, summary) {
   margin-block: 1.6em 1em;
 }
 .need {
-  color: #d5ead9;
+  color: var(--panel-text);
   max-width: 42ch;
 }
 .eintragen {
@@ -1576,7 +1637,7 @@ main :is(section[id], a, button, input, summary) {
   display: block;
   margin-bottom: 10px;
   font: 730 clamp(1.5rem, 2.1vw, 1.9rem) / 1.1 var(--head);
-  color: var(--pine);
+  color: var(--action);
   letter-spacing: -0.03em;
 }
 .haken {
@@ -1590,7 +1651,7 @@ main :is(section[id], a, button, input, summary) {
   width: 1.36rem;
   height: 1.36rem;
   flex: none;
-  accent-color: var(--pine);
+  accent-color: var(--action);
 }
 .eintragen input:focus-visible {
   outline: 3px solid var(--orange);
@@ -1605,12 +1666,18 @@ main :is(section[id], a, button, input, summary) {
   font-weight: 600;
 }
 .meldung.gut {
-  color: var(--pine);
+  color: var(--action);
 }
 .meldung:empty {
   display: none;
 }
 .no-js :is(.choose, .decide, .voice, .sound, #run-toggle, #menu, #wl-form) {
+  display: none;
+}
+.no-js .wahl {
+  all: unset;
+}
+.no-js .wahl svg {
   display: none;
 }
 .no-js .clip video {
@@ -1674,27 +1741,30 @@ main :is(section[id], a, button, input, summary) {
     --ink: #fbf3e7;
     --line: #56473e;
     --muted: #d3c4b5;
-    --green: #94d9b7;
-    --pine: #b7e5c4;
+    --brand: #ffa289;
+    --dark: #542417;
+    --wrist: #39251c;
+    --wrist-divider: #80523e;
     --orange: #ffa289;
+  }
+  :root[data-coach='marc'] {
+    --action: #b7e5c4;
+    --track: #38735b;
     --dark: #103728;
+    --wrist: #182b25;
+    --wrist-divider: #436458;
   }
   .logo img {
     content: url('img/zeichen-hell.svg');
   }
-  em {
-    color: var(--pine);
-  }
   .btn,
   .btn:hover,
+  .wahl[aria-pressed='true'],
   .watches button[aria-pressed='true'] {
     color: var(--dark);
   }
   .btn:hover {
-    background: #d9f6c6;
-  }
-  .track {
-    --pine: #38735b;
+    background: var(--soft);
   }
   #run-toggle:hover {
     background: #3a342a;
@@ -1715,14 +1785,11 @@ main :is(section[id], a, button, input, summary) {
   .decide button:hover {
     color: var(--dark);
   }
-  .wrist {
-    background: #182b25;
-  }
-  .info .note {
-    border-color: #436458;
+  .decide button:hover {
+    background: var(--soft);
   }
   .watches button:hover {
-    border-color: var(--leaf);
+    border-color: var(--soft);
   }
   .feld input {
     background: var(--paper);

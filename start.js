@@ -340,9 +340,20 @@
     yes.focus({ preventScroll: true });
   };
   paint('sleep');
+  // Nur der Name wechselt die Seitenfarbe. Beim Neuladen gilt wieder die Wahl aus dem HTML.
+  const choices = all('.wahl');
   // Es spricht immer nur ein Coach.
   const profiles = all('.profile'),
     videos = all('.clip video');
+  choices.forEach((choice) => {
+    choice.disabled = false;
+    choice.addEventListener('click', () => {
+      if (choice.getAttribute('aria-pressed') === 'true') return;
+      videos.forEach((video) => video.pause());
+      document.documentElement.dataset.coach = choice.dataset.name.toLowerCase();
+      choices.forEach((button) => button.setAttribute('aria-pressed', String(button === choice)));
+    });
+  });
   profiles.forEach((el, i) => {
     const v = videos[i],
       play = el.querySelector('.voice'),

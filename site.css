@@ -10,7 +10,7 @@
   --tinte: #2A211C;
   --leise: #6B5A50;
   --terra: #C8553D;
-  --knopf: #B4472F;
+  --knopf: #AE4028;
   --knopftext: #FFF8EE;
   --linie: #E6D5C1;
   --band: #2A211C;
@@ -473,7 +473,7 @@ th, td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; borde
 @media (min-width: 900px) { .paar { grid-template-columns: 1fr 1fr; gap: 32px; } .coach { padding: 28px; gap: 32px; } .coach .hoer { font-size: 0.9375rem; gap: 8px; padding: 12px 18px; } }
 @media (prefers-color-scheme: dark) { .coach[data-wer="marc"] .name { color: var(--marc-hell); } }
 
-/* Die Seite trägt Marcs Grün (data-coach am html-Element im Rahmen). */
+/* Die Unterseiten starten wie die Startseite immer mit Jana. */
 :root[data-coach="marc"] { --terra: #2F6B50; --knopf: #24543F; --locker: #BFD9CB; --lang: #173A2B; }
 @media (prefers-color-scheme: dark) { :root[data-coach="marc"] { --terra: #7FC2A0; --knopf: #2F6B50; --locker: #46705D; --lang: #CFE8DB; } }
 
@@ -485,11 +485,11 @@ th, td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; borde
 .schleifen figcaption { position: absolute; left: 12px; bottom: 12px; background: rgba(42, 33, 28, 0.78); color: #FFF8EE; font: 600 0.875rem/1 var(--text); padding: 9px 13px; border-radius: 999px; }
 @media (min-width: 900px) { .schleifen { grid-auto-flow: row; grid-template-columns: repeat(4, 1fr); gap: 20px; overflow: visible; margin-inline: 0; padding-inline: 0; } .schleifen figure:nth-child(even) { translate: 0 28px; } .kraft { padding-bottom: calc(clamp(56px, 9vw, 128px) + 28px); } }
 
-/* Kürzel M.A.R.C. in Kopf, Fuß und Text. */
-.mw b, .kopf .marke b, .fuss .wortmarke b { color: var(--marc); font-weight: inherit; }
+/* Die Wortmarke bleibt bei Janas Orange. */
+.mw b, .kopf .marke b, .fuss .wortmarke b { color: #AE4028; font-weight: inherit; }
 .buehne .lead .mw { font-weight: 700; }
-@media (prefers-color-scheme: dark) { .mw b, .kopf .marke b { color: var(--marc-hell); } }
-.fuss .wortmarke b { color: color-mix(in srgb, var(--marc-hell) 55%, var(--bandkarte)); }
+@media (prefers-color-scheme: dark) { .mw b, .kopf .marke b { color: #FFA289; } }
+.fuss .wortmarke b { color: color-mix(in srgb, #FFA289 55%, var(--bandkarte)); }
 
 .kopf .marke { font-size: clamp(1rem, 4.2vw, 1.25rem); white-space: nowrap; }
 
