@@ -143,7 +143,7 @@
       content="Dein Coach denkt einen Lauf voraus. Trainiere mit Jana oder Marc und einem persönlichen Laufplan für dein iPhone, mit oder ohne Apple Watch."
     />
     <link rel="icon" href="img/zeichen.svg" />
-    <link rel="stylesheet" href="start.css?v=coachfarben" />
+    <link rel="stylesheet" href="start.css?v=watch-stein" />
     <script src="start.js?v=jana" defer></script>
     <script src="beta.js" defer></script>
   </head>
@@ -455,16 +455,16 @@
       </section>
       <section class="wrist" id="uhr" aria-labelledby="watchTitle">
         <div class="page wristGrid">
+          <div class="info">
+            <p class="label">
+              <svg aria-hidden="true"><use href="#bars" /></svg>Unterwegs mit der Apple Watch
+            </p>
+            <h2 id="watchTitle">Ein Blick <em>genügt.</em></h2>
+            <p>
+              Beim lockeren Lauf siehst du deinen Puls, beim Intervall dein Tempo und die Zeit bis zur Pause.
+            </p>
+          </div>
           <div class="mock">
-            <svg viewBox="0 0 550 400" aria-hidden="true">
-              <g fill="none" stroke="currentColor" stroke-width="2">
-                <rect x="22" y="46" width="506" height="308" rx="154" />
-                <rect x="41" y="65" width="468" height="270" rx="135" />
-                <rect x="60" y="84" width="430" height="232" rx="116" />
-              </g>
-              <circle cx="135" cy="78" r="9" fill="#bc4f2e" />
-              <circle cx="98" cy="96" r="9" fill="#30735a" />
-            </svg>
             <div class="device">
               <div class="case">
                 <i></i><b></b
@@ -484,15 +484,7 @@
               </div>
             </div>
           </div>
-          <div class="info">
-            <p class="label">
-              <svg aria-hidden="true"><use href="#bars" /></svg>Unterwegs mit der Apple Watch
-            </p>
-            <h2 id="watchTitle">Ein Blick <em>genügt.</em></h2>
-            <p>
-              Wie läuft’s gerade? Deine Uhr zeigt dir, ob du im richtigen Bereich bist und wie lange der Abschnitt
-              noch dauert.
-            </p>
+          <div class="watchControls">
             <div class="choose watches" role="group" aria-label="Uhrenanzeige auswählen">
               <button data-screen="0" aria-pressed="true">Locker</button>
               <button data-screen="1" aria-pressed="false">Zu schnell</button>
@@ -502,8 +494,7 @@
               Dein Puls liegt bei 127. Genau richtig für diesen lockeren Abschnitt.
             </p>
             <p class="note">
-              Mit der Apple Watch kannst du dein iPhone zu Hause lassen. Du hast keine Uhr? Dann läufst du einfach
-              mit dem iPhone.
+              Mit der Apple Watch kannst du dein iPhone zu Hause lassen. Ohne Uhr läufst du mit dem iPhone.
             </p>
           </div>
         </div>

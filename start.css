@@ -34,7 +34,6 @@
   --panel-text: #ffede1;
   --panel-line: #da9985;
   --wrist: #f6e3d6;
-  --wrist-track: #cc8469;
   --wrist-line: #9c6553;
   --wrist-divider: #dbbda7;
   --paper: #fbf4e8;
@@ -61,7 +60,6 @@
   --panel-text: #e8f4e5;
   --panel-line: #92afa0;
   --wrist: #e5ecdc;
-  --wrist-track: #85a88a;
   --wrist-line: #6a9074;
   --wrist-divider: #becfb9;
 }
@@ -521,7 +519,7 @@ header.angedockt + main #run-toggle {
   position: relative;
   aspect-ratio: 1/1.64;
   width: 44%;
-  filter: drop-shadow(0 1.6cqw 2cqw #11251f45);
+  filter: drop-shadow(0 1.6cqw 2cqw #241d1738);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -532,21 +530,23 @@ header.angedockt + main #run-toggle {
   position: absolute;
   inset: 0 14%;
   border-radius: 21% 21% 19% 19%/14% 14% 14% 14%;
-  background: linear-gradient(
-    180deg,
-    #183226 0%,
-    #254b3b 2%,
-    #41785d 5%,
-    #386c53 8%,
-    #0b201a 16%,
-    #11291f 82%,
-    #254c3e 88%,
-    #33624c 94%,
-    #183225 99%
-  );
+  background:
+    linear-gradient(90deg, #423c3338, transparent 6% 94%, #423c3357),
+    linear-gradient(
+      180deg,
+      #99968e 0%,
+      #d5d2cb 2%,
+      #bcb9b2 7%,
+      #75716b 14%,
+      #484541 18% 82%,
+      #8e8a82 88%,
+      #bbb8b1 94%,
+      #a29f98 98%,
+      #716e67 100%
+    );
   box-shadow:
-    inset 1px 0 2px #87aa968a,
-    inset -2px 0 1px #0e241b;
+    inset 1px 1px 2px #fff9,
+    inset -1px -1px 2px #342f2959;
 }
 .case {
   width: 100%;
@@ -616,7 +616,7 @@ header.angedockt + main #run-toggle {
   bottom: -1%;
   width: 24.4%;
   transform: rotate(12deg);
-  filter: drop-shadow(0.15cqw 1.45cqw 1.85cqw #171a1066);
+  filter: drop-shadow(0.15cqw 1.45cqw 1.85cqw #241d174d);
 }
 .week {
   background: var(--dark);
@@ -993,26 +993,30 @@ blockquote {
 }
 .wristGrid {
   grid-template-columns: 47% 47%;
-  padding-block: clamp(70px, 8vw, 130px);
+  grid-template-areas: 'watch intro' 'watch controls';
+  padding-block: clamp(60px, 6vw, 94px);
+}
+.wristGrid .info {
+  grid-area: intro;
+  align-self: end;
 }
 .info h2 {
   font-size: 12cqw;
   margin-bottom: 23px;
 }
 .mock {
-  position: relative;
+  grid-area: watch;
   display: grid;
   place-items: center;
   container-type: inline-size;
 }
-.mock svg {
-  width: 100%;
-  color: var(--wrist-track);
-  position: absolute;
-}
 .mock .device {
-  width: 41%;
-  transform: rotate(-9deg);
+  width: min(60%, 324px);
+  transform: none;
+}
+.watchControls {
+  grid-area: controls;
+  align-self: start;
 }
 .case img.flick {
   animation: light 0.3s ease-out;
@@ -1029,6 +1033,7 @@ blockquote {
   margin-block: 1.6rem 1.05rem;
 }
 .watches button {
+  min-height: 44px;
   color: var(--action);
   border-color: var(--wrist-line);
 }
@@ -1041,10 +1046,13 @@ blockquote {
   border-color: var(--dark);
 }
 .watchText {
+  font-size: clamp(1.05rem, 1.5vw, 1.32rem);
+  line-height: 1.5;
+  min-height: 3em;
   font-weight: 620;
   color: var(--action);
 }
-.info .note {
+.watchControls .note {
   border-top: 1px solid var(--wrist-divider);
   padding-top: 1.2em;
   margin-top: 1.5em;
@@ -1438,18 +1446,30 @@ footer .note {
     text-align: left;
   }
   .wristGrid {
-    flex-direction: column-reverse;
-    gap: 42px;
+    gap: 22px;
+    padding-block: 36px;
   }
-  .mock {
-    width: 87%;
-    margin: 0 auto 10px;
+  .wristGrid .info,
+  .watchControls {
+    align-self: stretch;
+  }
+  .mock .device {
+    width: min(64%, 228px);
   }
   .info h2 {
-    margin-bottom: 20px;
+    margin-bottom: 14px;
   }
   .watches {
-    margin: 1.3rem 0 1rem;
+    justify-content: center;
+    margin: 0 0 0.75rem;
+  }
+  .watchText {
+    text-align: center;
+    text-wrap: balance;
+  }
+  .watchControls .note {
+    margin-top: 1rem;
+    padding-top: 1rem;
   }
   .faq summary {
     font-size: 1.12rem;
@@ -1790,7 +1810,7 @@ main :is(section[id], a, button, input, summary) {
   .chartHead span,
   #explain,
   .sound span,
-  .info .note {
+  .watchControls .note {
     color: var(--muted);
   }
   .decide button:first-child,
