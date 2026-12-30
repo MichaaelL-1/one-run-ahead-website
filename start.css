@@ -232,6 +232,12 @@ header.angedockt #kopfbahn {
   header.angedockt::after {
     opacity: 1;
   }
+  /* Beim Zurückscrollen die überlagerte Gerade sofort entfernen.
+     Sonst kann in Chrome die Pausentaste über der ersten Zeile stehen bleiben. */
+  header:not(.angedockt) #kopfbahn,
+  header:not(.angedockt)::after {
+    transition: none;
+  }
   #kopfbahn {
     position: absolute;
     z-index: 1;
