@@ -35,7 +35,7 @@
     len = lap.getTotalLength(),
     scene = byId('scene'),
     stadium = byId('stadium'),
-    watch = scene.querySelector('.smallwatch'),
+    phone = scene.querySelector('.phone'),
     offsets = [0, 55, 125]; // Marc, du, Jana
   let distance = -320,
     straightDistance = 0,
@@ -160,8 +160,11 @@
     if (angle === tilt && docked === showHeader) return;
     tilt = angle;
     stadium.style.transform = tilt ? 'perspective(' + perspective + 'px) rotateX(' + tilt + 'rad)' : '';
-    controls[0].style.setProperty('--rise', 13 * amount + '%');
-    watch.style.translate = tilt ? '0 ' + -17 * amount + '%' : '';
+    // Der Pausenknopf sitzt im Zipfel der Sprechblase und kippt mit der Ebene mit.
+    const near = 1 / (1 - (186.5 * Math.sin(tilt) * width) / (640 * perspective));
+    controls[0].style.left = 50 - 29.6 * near + '%';
+    controls[0].style.top = 50 + 41 * Math.cos(tilt) * near + '%';
+    phone.style.translate = tilt ? '0 ' + -7 * amount + '%' : '';
     const changed = docked !== showHeader;
     docked = showHeader;
     header.classList.toggle('angedockt', docked);

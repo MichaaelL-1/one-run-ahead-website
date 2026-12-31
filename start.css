@@ -28,6 +28,7 @@
   --ink: #27211b;
   --action: #ae4028;
   --track: #c8553d;
+  --lane: #f8efdb94;
   --dark: #6a2d20;
   --soft: #ffd1b7;
   --accent: #feaa80;
@@ -498,11 +499,11 @@ h2 em {
 }
 #run-toggle {
   position: absolute;
-  top: calc(95% - var(--rise, 0%));
-  transform: translateY(-50%);
-  left: 29%;
-  font-size: clamp(14px, 3.1cqw, 20px);
-  color: var(--action);
+  top: 91%;
+  transform: translate(-50%, -50%);
+  left: 20.4%;
+  font-size: clamp(10px, 2.3cqw, 14px);
+  color: #fffaf0;
   width: 44px;
   height: 44px;
   border-radius: 50%;
@@ -513,110 +514,87 @@ header.angedockt + main #run-toggle {
   visibility: hidden;
 }
 #run-toggle:hover {
-  background: #ebe7d6;
+  background: #2412093d;
 }
+/* Eigene, neutrale Uhr. Das Armband ist die Laufbahn, drei Spuren in der Farbe des Coaches.
+   Es läuft bis zum Rand des umgebenden Feldes, das den Überstand abschneidet. */
 .device {
   position: relative;
-  aspect-ratio: 1/1.64;
-  width: 44%;
-  filter: drop-shadow(0 1.6cqw 2cqw #241d1738);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transform: rotate(-6deg);
+  isolation: isolate;
+  aspect-ratio: 100/118;
+  container-type: inline-size;
 }
-.device:before {
-  content: '';
+.band {
   position: absolute;
-  inset: 0 14%;
-  border-radius: 21% 21% 19% 19%/14% 14% 14% 14%;
-  background:
-    linear-gradient(90deg, #423c3338, transparent 6% 94%, #423c3357),
-    linear-gradient(
-      180deg,
-      #99968e 0%,
-      #d5d2cb 2%,
-      #bcb9b2 7%,
-      #75716b 14%,
-      #484541 18% 82%,
-      #8e8a82 88%,
-      #bbb8b1 94%,
-      #a29f98 98%,
-      #716e67 100%
-    );
-  box-shadow:
-    inset 1px 1px 2px #fff9,
-    inset -1px -1px 2px #342f2959;
+  z-index: -1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  fill: var(--track);
+  stroke: none;
 }
 .case {
-  width: 100%;
-  aspect-ratio: 1/1.16;
-  border-radius: 27%/24%;
-  background: linear-gradient(
-    143deg,
-    #101513 0%,
-    #61635e 8%,
-    #171916 16%,
-    #2c2d2b 22%,
-    #161916 56%,
-    #4c4a47 95%,
-    #1d1c1a 100%
-  );
-  box-shadow:
-    0 0 1px 1px #171815,
-    inset 0 2px 2px #ffffff42;
+  position: relative;
   display: grid;
   place-items: center;
-  position: relative;
-  isolation: isolate;
+  width: 100%;
+  height: 100%;
+  border-radius: 29%/24.6%;
+  background: linear-gradient(150deg, #6b5f56, #2d2621 22% 74%, #574c44);
+  box-shadow:
+    0 0 0 0.35cqw #1a1411,
+    0 1.6cqw 3.4cqw #2412095c,
+    0 5cqw 9cqw #24120938;
 }
 .case:before {
   content: '';
   position: absolute;
-  inset: 2.1%;
-  background: #030303;
-  border-radius: 26%/24%;
-  box-shadow:
-    0 -1px 2px #95938c,
-    0 1px 1px #41413c;
+  inset: 1.5cqw;
+  background: #000;
+  border-radius: 27.8%/23.4%;
 }
-.case i,
-.case b {
+.case i {
   position: absolute;
   z-index: -1;
-  background: repeating-linear-gradient(#30322d 0 1px, #181a14 1px 2px);
-  right: -4.7%;
-  width: 5.9%;
-  height: 18%;
-  top: 20%;
-  border-radius: 0 55% 60% 0/0 18% 18% 0;
-  box-shadow:
-    inset -1px 0 #84837b,
-    0 0 0 1px #222420;
-}
-.case b {
-  right: -1.6%;
-  height: 26%;
-  top: 55%;
-  width: 2%;
-  background: #191a18;
-  border-radius: 2px;
-  box-shadow: inset -1px 0 #494b45;
+  right: -2.9cqw;
+  top: 42%;
+  width: 5cqw;
+  height: 16%;
+  border-radius: 0 2.2cqw 2.2cqw 0/0 3cqw 3cqw 0;
+  background: linear-gradient(#574c44, #2d2621 30% 70%, #1a1411);
+  box-shadow: 0 0 0 0.35cqw #1a1411;
 }
 .case img {
-  border-radius: 24%/21%;
   position: relative;
-  width: 87%;
+  width: 92.5%;
   height: auto;
-  max-height: 93%;
+  border-radius: 25%/21%;
 }
-.smallwatch {
+/* iPhone im Titelbild. Es zeigt den gewählten Coach. */
+.phone {
   position: absolute;
-  right: 4.8%;
-  bottom: -1%;
-  width: 24.4%;
-  transform: rotate(12deg);
-  filter: drop-shadow(0.15cqw 1.45cqw 1.85cqw #241d174d);
+  right: 5.5%;
+  bottom: -6%;
+  width: 26%;
+  aspect-ratio: 315/686;
+  border-radius: 4.6cqw;
+  overflow: hidden;
+  border: 0.85cqw solid #17110e;
+  background: #17110e;
+  box-shadow:
+    0 0 0 0.16cqw #5a4e46,
+    0 2.2cqw 4.4cqw #24120952;
+}
+.phone img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 3.7cqw;
+}
+:root[data-coach='jana'] .phone [data-for='marc'],
+:root[data-coach='marc'] .phone [data-for='jana'] {
+  display: none;
 }
 .week {
   background: var(--dark);
@@ -990,11 +968,12 @@ blockquote {
 }
 .wrist {
   background: var(--wrist);
+  overflow: hidden;
 }
 .wristGrid {
   grid-template-columns: 47% 47%;
   grid-template-areas: 'watch intro' 'watch controls';
-  padding-block: clamp(60px, 6vw, 94px);
+  padding-block: clamp(84px, 8.4vw, 128px);
 }
 .wristGrid .info {
   grid-area: intro;
@@ -1011,8 +990,7 @@ blockquote {
   container-type: inline-size;
 }
 .mock .device {
-  width: min(60%, 324px);
-  transform: none;
+  width: min(64%, 348px);
 }
 .watchControls {
   grid-area: controls;
@@ -1050,7 +1028,6 @@ blockquote {
   line-height: 1.5;
   min-height: 3em;
   font-weight: 620;
-  color: var(--action);
 }
 .watchControls .note {
   border-top: 1px solid var(--wrist-divider);
@@ -1211,6 +1188,18 @@ footer .note {
     text-align: center;
   }
 }
+@media (max-width: 860px) {
+  #links {
+    gap: 14px;
+    font-size: 0.84rem;
+  }
+  .logo {
+    font-size: 1.16rem;
+  }
+  .btn.small {
+    padding-inline: 1.05em;
+  }
+}
 @media (max-width: 760px) {
   .page {
     width: min(90%, 560px);
@@ -1326,10 +1315,6 @@ footer .note {
   }
   .photo {
     border-width: 3px;
-  }
-  #run-toggle {
-    left: 28%;
-    top: calc(97% - var(--rise, 0%));
   }
   .planLayout,
   .wristGrid,
@@ -1453,8 +1438,15 @@ footer .note {
   .watchControls {
     align-self: stretch;
   }
+  /* Am Handy läuft das Band durch ein eigenes Feld. */
+  .mock {
+    overflow: hidden;
+    border-radius: 28px;
+    background: var(--paper);
+    padding-block: 38px;
+  }
   .mock .device {
-    width: min(64%, 228px);
+    width: min(64%, 236px);
   }
   .info h2 {
     margin-bottom: 14px;
@@ -1731,7 +1723,7 @@ main :is(section[id], a, button, input, summary) {
     display: inline-block;
     animation: advance 0.66s 0.35s both;
   }
-  .smallwatch {
+  .phone {
     animation: appear 0.72s 0.7s backwards;
   }
   @keyframes advance {
@@ -1797,9 +1789,6 @@ main :is(section[id], a, button, input, summary) {
   }
   .btn:hover {
     background: var(--soft);
-  }
-  #run-toggle:hover {
-    background: #3a342a;
   }
   .story,
   .eintragen {
@@ -1875,21 +1864,30 @@ main :is(section[id], a, button, input, summary) {
   align-self: center;
   container-type: inline-size;
 }
+/* Video und Uhr stehen gleich hoch nebeneinander, nichts verdeckt Jana. */
 .squat {
-  position: relative;
+  display: grid;
+  grid-template-columns: 49% 48%;
+  justify-content: space-between;
 }
-.squatClip {
+.squatClip,
+.watchCard {
   position: relative;
-  width: 70%;
-  border-radius: 6cqw;
+  border-radius: 5cqw;
   overflow: hidden;
   background: var(--wrist);
 }
 .squatClip video {
+  position: absolute;
+  inset: 0;
   width: 100%;
-  height: auto;
-  aspect-ratio: 3/4;
+  height: 100%;
   object-fit: cover;
+}
+.watchCard {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 3/4.15;
 }
 #squatToggle {
   position: absolute;
@@ -1906,12 +1904,8 @@ main :is(section[id], a, button, input, summary) {
 #squatToggle:hover {
   background: #221d18;
 }
-.strengthDemo .device {
-  position: absolute;
-  right: 2.5%;
-  bottom: 3%;
-  width: 40%;
-  transform: none;
+.watchCard .device {
+  width: 78%;
 }
 .strengthDemo figcaption {
   margin-top: 1em;
@@ -1934,7 +1928,7 @@ main :is(section[id], a, button, input, summary) {
 /* Die Tasten liegen auf den Originalaufnahmen aus dem watchOS-Simulator. */
 .lift {
   position: relative;
-  width: 88%;
+  width: 92.5%;
   aspect-ratio: 416/496;
 }
 .lift img,
@@ -1942,7 +1936,7 @@ main :is(section[id], a, button, input, summary) {
   width: 100%;
   height: 100%;
   max-height: 100%;
-  border-radius: 23%/20%;
+  border-radius: 25%/21%;
   object-fit: contain;
 }
 .lift button,
@@ -2006,12 +2000,6 @@ main :is(section[id], a, button, input, summary) {
   .strength {
     grid-template-columns: 46% 50%;
   }
-  .strengthDemo .device {
-    width: 42%;
-  }
-  .squatClip {
-    width: 66%;
-  }
 }
 @media (max-width: 800px) {
   .strength {
@@ -2030,11 +2018,14 @@ main :is(section[id], a, button, input, summary) {
   .strengthDemo {
     margin-top: 1.4rem;
   }
-  .strengthDemo .device {
-    width: max(42%, 154px);
+  .squat {
+    grid-template-columns: 39% 58%;
   }
-  .squatClip {
-    width: 65%;
+  .watchCard {
+    aspect-ratio: 3/3.7;
+  }
+  .watchCard .device {
+    width: 84%;
   }
   #squatToggle {
     width: 44px;
@@ -2052,13 +2043,6 @@ main :is(section[id], a, button, input, summary) {
 }
 @media (max-width: 385px) {
   .squat {
-    padding-bottom: 10%;
-  }
-  .strengthDemo .device {
-    bottom: 0;
-    width: 48%;
-  }
-  .squatClip {
-    width: 59%;
+    grid-template-columns: 35% 62%;
   }
 }

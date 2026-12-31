@@ -143,8 +143,8 @@
       content="Dein Coach denkt einen Lauf voraus. Trainiere mit Jana oder Marc und einem persönlichen Laufplan für dein iPhone, mit oder ohne Apple Watch."
     />
     <link rel="icon" href="img/zeichen.svg" />
-    <link rel="stylesheet" href="start.css?v=kraft-uhr-1" />
-    <script src="start.js?v=jana" defer></script>
+    <link rel="stylesheet" href="start.css?v=uhr-2" />
+    <script src="start.js?v=uhr-2" defer></script>
     <script src="kraft.js?v=1" defer></script>
     <script src="beta.js" defer></script>
   </head>
@@ -195,6 +195,10 @@
           <rect x="2" y="7" width="20" height="14" rx="3" />
           <path d="M8 7V5q0-2 2-2h4q2 0 2 2v2M7 7v14M17 7v14" />
         </symbol>
+        <g id="band">
+          <path d="M18-900V-13C18-5 16 0 12 7V111C16 118 18 123 18 131V1018H82V131C82 123 84 118 88 111V7C84 0 82-5 82-13V-900Z" />
+          <path stroke="var(--lane)" stroke-width=".8" d="M39.3-900V1018M60.7-900V1018" />
+        </g>
         <symbol id="tick" viewBox="0 0 24 24"><path d="M3 13l6 6L21 5" /></symbol>
       </defs>
     </svg>
@@ -301,12 +305,21 @@
               </g>
             </svg>
           </div>
-          <div
-            class="device smallwatch"
-            role="img"
-            aria-label="Apple Watch mit der App im lockeren Lauf. Puls 127, im Zielbereich."
-          >
-            <div class="case"><i></i><b></b><img src="img/uhr-locker.png" alt="" /></div>
+          <div class="phone">
+            <img
+              data-for="jana"
+              src="img/app-heute-jana.webp"
+              width="315"
+              height="686"
+              alt="Die App am Morgen. Jana schlägt 40 Minuten locker vor und sagt, welches Tempo passt."
+            /><img
+              data-for="marc"
+              src="img/app-heute-marc.webp"
+              width="315"
+              height="686"
+              loading="lazy"
+              alt="Die App am Morgen. Marc schlägt 40 Minuten locker vor und sagt, welches Tempo passt."
+            />
           </div>
           <button type="button" id="run-toggle" aria-label="Läufer pausieren" title="Läufer pausieren">
             <svg class="icon" aria-hidden="true"><use href="#pause" /></svg>
@@ -467,8 +480,9 @@
           </div>
           <div class="mock">
             <div class="device">
+              <svg class="band" viewBox="0 0 100 118" aria-hidden="true"><use href="#band" /></svg>
               <div class="case">
-                <i></i><b></b
+                <i></i
                 ><img
                   id="screen"
                   src="img/uhr-locker.png"
@@ -521,22 +535,25 @@
                 <svg class="icon" aria-hidden="true"><use href="#play" /></svg>
               </button>
             </div>
-            <div class="device">
-              <div class="case">
-                <i></i><b></b>
-                <div class="lift" role="group" aria-label="Kniebeuge auf der Apple Watch" aria-describedby="liftHint">
-                  <img id="liftScreen" src="img/kraft-uhr/satz1.png" width="416" height="496"
-                       alt="Kniebeuge, erster von zwei Sätzen. Ziel sind zwölf Wiederholungen." />
-                  <video hidden id="liftRest" muted playsinline preload="none" aria-label="Pause vor dem zweiten Satz"
-                         poster="img/kraft-uhr/pause.png" src="img/kraft-uhr/pause.mp4"></video>
-                  <input hidden id="liftWheel" type="range" min="10" max="14" value="12" step="1"
-                         aria-label="Wiederholungen" aria-orientation="vertical" />
-                  <button type="button" hidden id="liftExtra" aria-label="30 Sekunden länger"></button>
-                  <button type="button" hidden id="liftNext" aria-label="Fertig"></button>
-                  <div class="liftFeedback" hidden role="group" aria-label="Wie viele hättest du noch geschafft?">
-                    <button type="button" aria-label="Keine oder eine"></button>
-                    <button type="button" aria-label="Zwei bis drei"></button>
-                    <button type="button" aria-label="Vier oder mehr"></button>
+            <div class="watchCard">
+              <div class="device">
+                <svg class="band" viewBox="0 0 100 118" aria-hidden="true"><use href="#band" /></svg>
+                <div class="case">
+                  <i></i>
+                  <div class="lift" role="group" aria-label="Kniebeuge auf der Apple Watch" aria-describedby="liftHint">
+                    <img id="liftScreen" src="img/kraft-uhr/satz1.png" width="416" height="496"
+                         alt="Kniebeuge, erster von zwei Sätzen. Ziel sind zwölf Wiederholungen." />
+                    <video hidden id="liftRest" muted playsinline preload="none" aria-label="Pause vor dem zweiten Satz"
+                           poster="img/kraft-uhr/pause.png" src="img/kraft-uhr/pause.mp4"></video>
+                    <input hidden id="liftWheel" type="range" min="10" max="14" value="12" step="1"
+                           aria-label="Wiederholungen" aria-orientation="vertical" />
+                    <button type="button" hidden id="liftExtra" aria-label="30 Sekunden länger"></button>
+                    <button type="button" hidden id="liftNext" aria-label="Fertig"></button>
+                    <div class="liftFeedback" hidden role="group" aria-label="Wie viele hättest du noch geschafft?">
+                      <button type="button" aria-label="Keine oder eine"></button>
+                      <button type="button" aria-label="Zwei bis drei"></button>
+                      <button type="button" aria-label="Vier oder mehr"></button>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -691,7 +708,7 @@
                   <a href="datenschutz.html">Datenschutz</a></span
                 ></label
               >
-              <button type="submit" class="btn" disabled>Bescheid geben</button>
+              <button type="submit" class="btn" disabled>Eintragen</button>
               <p class="meldung" id="wl-meldung" role="status" aria-live="polite"></p>
             </form>
             <noscript>Zum Eintragen in die Beta-Liste brauchst du JavaScript.</noscript>

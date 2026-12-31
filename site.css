@@ -282,11 +282,11 @@ main.start > section { padding-block: clamp(64px, 10vw, 140px); }
 .band .marke-klein { color: #F0907A; }
 .band em.k { color: #F0907A; }
 .zahlen { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 28px 40px; margin: 0 0 clamp(40px, 6vw, 80px); border-block: 1px solid var(--bandlinie); padding-block: clamp(24px, 4vw, 44px); }
-.zahlen div { display: grid; gap: 8px; }
+.zahlen div { display: grid; gap: 8px; align-content: start; }
 .zahlen dt { order: 2; color: var(--bandleise); font-size: 1rem; max-width: 18em; }
 .zahlen dd { margin: 0; font: 800 clamp(4rem, 11vw, 8.5rem)/0.85 var(--gross); font-stretch: 80%; letter-spacing: 0; color: #F0907A; font-variant-numeric: tabular-nums; }
 .saetze { display: grid; gap: 0 48px; grid-template-columns: 1fr; padding: 0; margin: 0; list-style: none; counter-reset: s; }
-.saetze li { border-top: 1px solid var(--bandlinie); padding-block: 22px 26px; display: grid; grid-template-columns: 2.2rem 1fr; gap: 6px 12px; counter-increment: s; }
+.saetze li { border-top: 1px solid var(--bandlinie); padding-block: 22px 26px; display: grid; grid-template-columns: 2.2rem 1fr; gap: 6px 12px; align-content: start; counter-increment: s; }
 .saetze li::before { content: counter(s); font: italic 400 1.375rem/1.2 var(--kursiv); color: #F0907A; grid-row: span 2; }
 .saetze p { color: var(--bandleise); font-size: 1rem; grid-column: 2; }
 .ehrlich { margin-top: 36px; max-width: 44em; color: var(--bandleise); }
