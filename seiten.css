@@ -207,6 +207,17 @@ main :is(section[id], a, button, summary, video) {
   background: #fbf3e7;
   border-radius: 19px;
 }
+@media (min-width: 600px) and (max-width: 899px) {
+  .register > div {
+    grid-template-columns: 1fr auto;
+    grid-template-rows: auto 1fr;
+    column-gap: 36px;
+    align-items: start;
+  }
+  .mini {
+    grid-area: 1/2 / span 2;
+  }
+}
 @media (min-width: 900px) {
   .register > div {
     grid-template-columns: 3fr 7fr auto;
