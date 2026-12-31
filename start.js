@@ -3,27 +3,6 @@
   document.documentElement.classList.remove('no-js');
   const byId = (id) => document.getElementById(id),
     all = (s) => Array.from(document.querySelectorAll(s));
-  const menu = byId('menu'),
-    links = byId('links');
-  function toggleMenu(on) {
-    menu.setAttribute('aria-expanded', String(on));
-    menu.setAttribute('aria-label', on ? 'Menü schließen' : 'Menü öffnen');
-    links.classList.toggle('open', on);
-  }
-  menu.addEventListener('click', () => {
-    const open = !links.classList.contains('open');
-    toggleMenu(open);
-    if (open) links.querySelector('a').focus({ preventScroll: true });
-  });
-  document.addEventListener('click', (e) => {
-    if (!menu.contains(e.target)) toggleMenu(false);
-  });
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && links.classList.contains('open')) {
-      toggleMenu(false);
-      menu.focus();
-    }
-  });
   // Die Schrittlänge und die aktuelle Bewegung bleiben beim Wechsel der Bahn erhalten.
   const motion = matchMedia('(prefers-reduced-motion: reduce)'),
     header = document.querySelector('header'),
@@ -347,13 +326,16 @@
   const choices = all('.wahl');
   // Es spricht immer nur ein Coach.
   const profiles = all('.profile'),
-    videos = all('.clip video');
+    videos = all('.clip video'),
+    screens = all('.mock .case img');
   choices.forEach((choice) => {
     choice.disabled = false;
     choice.addEventListener('click', () => {
       if (choice.getAttribute('aria-pressed') === 'true') return;
       videos.forEach((video) => video.pause());
-      document.documentElement.dataset.coach = choice.dataset.name.toLowerCase();
+      const coach = choice.dataset.name.toLowerCase();
+      document.documentElement.dataset.coach = coach;
+      screens.forEach((img) => (img.src = img.dataset[coach]));
       choices.forEach((button) => button.setAttribute('aria-pressed', String(button === choice)));
     });
   });
@@ -400,8 +382,7 @@
     'Dein Puls liegt bei 146. Die Uhr zeigt dir, dass du etwas ruhiger laufen solltest.',
     'Dein Tempo passt. Noch 55 Sekunden bis zum Ende des schnellen Abschnitts.',
   ];
-  const screens = all('.mock .case img'),
-    selects = all('[data-screen]');
+  const selects = all('[data-screen]');
   selects.forEach(
     (b, n) =>
       (b.onclick = () => {

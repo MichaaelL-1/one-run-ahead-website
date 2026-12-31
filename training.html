@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbf4e8">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#241c18">
 <title>So entsteht dein Trainingsplan · One Run Ahead</title>
 <meta name="description" content="Vom ersten Ziel bis zum Wochenrückblick. So planen Marc und Jana dein Lauftraining auf dem iPhone und berücksichtigen dein Tempo, deine Lauftage und deine Erholung.">
 <link rel="canonical" href="https://onerunahead.com/training.html">
@@ -12,50 +14,45 @@
 <meta property="og:description" content="Vom ersten Ziel bis zum Wochenrückblick. So planen Marc und Jana dein Lauftraining auf dem iPhone und berücksichtigen dein Tempo, deine Lauftage und deine Erholung.">
 <meta property="og:url" content="https://onerunahead.com/training.html">
 <meta property="og:locale" content="de_DE">
-<meta property="og:image" content="https://onerunahead.com/img/fluss.jpg">
-<meta property="og:image:alt" content="Ein Läufer auf einem Uferweg im Morgenlicht.">
+<meta property="og:image" content="https://onerunahead.com/img/teilen.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="One Run Ahead. Dein Coach denkt einen Lauf voraus. Daneben eine Uhr mit dem Puls im Lauf.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="apple-touch-icon" href="img/app-icon.png">
 <link rel="icon" href="img/zeichen.svg" type="image/svg+xml">
-<link rel="stylesheet" href="site.css?v=uhr-2">
-<style>
-  main.start > section:first-child { padding-top: clamp(32px, 5vw, 72px); }
-  h1 { font-size: clamp(2.5rem, 7vw, 5rem); }
-  main { overflow-wrap: anywhere; }
-  .kopfzeile a { font-size: 1rem; font-weight: 600; }
-  .weiter { padding-block: clamp(40px, 6vw, 80px); }
-  @media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after { transition: none !important; animation: none !important; }
-    .pille:hover::after, .register > div:hover .mini { transform: none; }
-  }
-  .tafeln h2 { font-size: clamp(1.75rem, 3.2vw, 2.75rem); font-stretch: 80%; }
-  #rundbahn[hidden] + .tafeln { position: static; width: auto; height: auto; display: grid; gap: 36px; }
-  @media (max-width: 599px) {
-    .stationen li:last-child span { margin-left: 22px; }
-  }
-  @media (max-width: 430px) {
-    .tafeln .geraet { width: 25vw; }
-    .tafeln article { gap: 16px; }
-    .stationen span { padding-inline: 5px; font-size: .75rem; }
-  }
-</style>
+<link rel="stylesheet" href="basis.css?v=bahn-1">
+<link rel="stylesheet" href="seiten.css?v=bahn-1">
+<script src="menue.js?v=bahn-1" defer></script>
 </head>
 <body>
-<header class="kopf"><div class="breit">
-  <a class="marke" href="./" aria-label="One Run Ahead – Startseite"><img class="zeichen-hell" src="img/zeichen.svg" alt=""><img class="zeichen-dunkel" src="img/zeichen-hell.svg" alt=""><span lang="en"><b>One Run Ahead</b></span></a>
-  <nav aria-label="Hauptnavigation"><a href="funktionen.html">Funktionen</a><a class="pille" href="./#testen">Beta</a></nav>
-</div></header>
-<main class="start">
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position: absolute"><defs>
+  <symbol id="zeichen" viewBox="0 0 100 100" fill="currentColor"><path d="M23.3 68L20.33 90.9A1.7 1.7 0 0 0 23.05 92.35L49 72z" /><path d="M36 13H64a30 30 0 0 1 0 60H36a30 30 0 0 1 0 -60z" /><path fill="var(--paper)" fill-rule="evenodd" d="M36 19.8H64a23.2 23.2 0 0 1 0 46.4H36a23.2 23.2 0 0 1 0 -46.4zM36 23.2H64a19.8 19.8 0 0 1 0 39.6H36a19.8 19.8 0 0 1 0 -39.6z" /><path fill="var(--paper)" d="M36 30H64a13 13 0 0 1 0 26H36a13 13 0 0 1 0 -26z" /><path d="M35.00 50.68L36.75 43.68A3.4 3.4 0 0 1 43.34 45.32L41.60 52.32A3.4 3.4 0 0 1 35.00 50.68zM45.20 50.68L48.07 39.18A3.4 3.4 0 0 1 54.67 40.82L51.80 52.32A3.4 3.4 0 0 1 45.20 50.68zM55.40 50.68L59.39 34.68A3.4 3.4 0 0 1 65.99 36.32L62.00 52.32A3.4 3.4 0 0 1 55.40 50.68z" /></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3.5 12h16M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+  <symbol id="bars" viewBox="0 0 28 24"><path d="M3 20l1.5-6M11 20l3-12M19 20l4.5-18" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" /></symbol>
+</defs></svg>
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+<header>
+  <div class="page top">
+    <a class="logo" href="./" aria-label="One Run Ahead – Startseite"><svg width="46" height="46" aria-hidden="true"><use href="#zeichen" /></svg>One Run Ahead</a>
+    <nav id="links" aria-label="Hauptmenü"><a href="./#plan">Dein Plan</a><a href="./#coaches">Jana &amp; Marc</a><a href="./#uhr">Apple Watch</a><a href="./#kraft">Kraft</a><a href="./#fragen">Fragen</a></nav>
+    <a href="./#testen" class="btn small" aria-label="Für die Beta vormerken"><span><span class="weit">Beta </span>vormerken</span><svg class="icon" aria-hidden="true"><use href="#arrow" /></svg></a>
+    <button type="button" id="menu" hidden aria-label="Menü öffnen" aria-expanded="false" aria-controls="links"><span></span><span></span></button>
+  </div>
+</header>
+<main id="inhalt">
 
-  <section class="kreis" id="kreis">
-    <div class="breit">
-      <div class="kopfzeile zwei">
-        <p class="marke-klein">Dein Lauftraining</p>
-        <h1>Dein Plan in <em class="k">fünf Schritten.</em></h1>
+  <section id="kreis">
+    <div class="page">
+      <div class="sectionHead">
+        <div>
+          <p class="label"><svg aria-hidden="true"><use href="#bars" /></svg>Dein Lauftraining</p>
+          <h1>Dein Plan in <em>fünf Schritten.</em></h1>
+        </div>
         <p>Du legst dein Ziel und deine Lauftage fest. Marc oder Jana begleitet dich. Aus deinen Läufen und deinem Rückblick entsteht die nächste Woche.<br><a href="#wissenschaft">Wie die App dein Training berechnet</a></p>
       </div>
       <div class="kreisraster">
-        <div class="runde gross" id="rundbahn" hidden>
+        <div class="runde" id="rundbahn" hidden>
           <div class="spur"><span class="feld"></span></div>
           <svg aria-hidden="true"><path id="o-fort"/></svg>
           <div class="mitte" aria-hidden="true"><span class="nr" id="k-nr">1</span><span class="von">von 5</span></div>
@@ -78,9 +75,15 @@
     </div>
   </section>
 
-  <section class="band" id="wissenschaft">
-    <div class="breit">
-      <div class="kopfzeile zwei"><p class="marke-klein">Das Fundament</p><h2>Die Wissenschaft <em class="k">dahinter.</em></h2><p>Für jeden Lauf gelten Regeln aus Sportwissenschaft und Trainerpraxis. In der App kannst du zu jeder Regel die Quelle nachlesen.</p></div>
+  <section class="dunkel" id="wissenschaft">
+    <div class="page">
+      <div class="sectionHead">
+        <div>
+          <p class="label"><svg aria-hidden="true"><use href="#bars" /></svg>Das Fundament</p>
+          <h2>Die Wissenschaft <em>dahinter.</em></h2>
+        </div>
+        <p>Für jeden Lauf gelten Regeln aus Sportwissenschaft und Trainerpraxis. In der App kannst du zu jeder Regel die Quelle nachlesen.</p>
+      </div>
       <dl class="zahlen">
         <div><dt>Quellen aus Sportwissenschaft und Trainerpraxis</dt><dd>220+</dd></div>
         <div><dt>Themen vom Laufeinstieg bis zur Wettkampfvorbereitung</dt><dd>50</dd></div>
@@ -97,20 +100,19 @@
       <p class="ehrlich"><strong>Wie gut sind die Regeln belegt?</strong> Zu jeder Quelle steht in der App, wie stark der Beleg ist. Empfehlungen aus der Trainerpraxis kennzeichnen wir als solche. Wie die einzelnen Regeln zusammenwirken, prüfen wir weiter.</p>
     </div>
   </section>
-  <nav class="breit rufe weiter" aria-label="Weiterlesen">
-    <a class="pille" href="./#testen">Zur Beta</a>
-    <a class="zweit" href="funktionen.html">Alle Funktionen</a>
-    <a href="./#uhr">Apple Watch ausprobieren</a>
+  <nav class="page weiter" aria-label="Weiterlesen">
+    <a class="btn" href="./#testen">Für die Beta vormerken <svg class="icon" aria-hidden="true"><use href="#arrow" /></svg></a>
+    <a href="funktionen.html">Alle Funktionen</a>
     <a href="./">Zur Startseite</a>
   </nav>
 </main>
-<footer class="fuss"><div class="breit">
-  <nav aria-label="Rechtliches und Hilfe"><a href="datenschutz.html">Datenschutz</a><a href="hilfe.html">Hilfe</a><a href="impressum.html">Impressum</a></nav>
-  <p>Marc und Jana sind erfundene Figuren. Ihre Bilder, Stimmen und Videos sind mit KI erzeugt.</p>
-  <p>One Run Ahead gibt Trainingsempfehlungen und ersetzt keine ärztliche Beratung.</p>
-  <p>Eine App von <a href="https://leotio.com/de/studios/">Leotio Studios</a>.</p>
-  <p class="wortmarke" aria-hidden="true"><span lang="en"><b>One Run Ahead</b></span></p>
-</div></footer>
+<footer class="page">
+  <div class="last">
+    <a class="logo" href="./" aria-label="One Run Ahead – Startseite"><svg width="38" height="38" aria-hidden="true"><use href="#zeichen" /></svg>One Run Ahead</a>
+    <nav aria-label="Weitere Informationen"><a href="hilfe.html">Hilfe</a><a href="datenschutz.html">Datenschutz</a><a href="impressum.html">Impressum</a></nav>
+  </div>
+  <p class="note">Eine App von <a href="https://leotio.com/de/studios/">Leotio Studios</a>. Die App gibt Trainingsempfehlungen und ersetzt keine ärztliche Beratung. Marc und Jana sind erfundene Figuren. Ihre Bilder, Stimmen und Videos sind mit KI erzeugt.</p>
+</footer>
 <script>
 // Ohne JavaScript bleiben alle fünf Schritte untereinander lesbar.
 (() => {

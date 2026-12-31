@@ -16,10 +16,10 @@
     />
     <meta property="og:url" content="https://onerunahead.com/" />
     <meta property="og:locale" content="de_DE" />
-    <meta property="og:image" content="https://onerunahead.com/img/fluss.jpg" />
-    <meta property="og:image:width" content="1100" />
-    <meta property="og:image:height" content="825" />
-    <meta property="og:image:alt" content="One Run Ahead – Läuferin am Fluss im Morgenlicht" />
+    <meta property="og:image" content="https://onerunahead.com/img/teilen.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="One Run Ahead. Dein Coach denkt einen Lauf voraus. Daneben eine Uhr mit dem Puls im Lauf." />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="apple-touch-icon" href="img/app-icon.png" />
     <script type="application/ld+json">
@@ -32,7 +32,7 @@
             "name": "One Run Ahead",
             "description": "Dein Coach denkt einen Lauf voraus. Trainiere mit Jana oder Marc und einem persönlichen Laufplan für dein iPhone, mit oder ohne Apple Watch.",
             "url": "https://onerunahead.com/",
-            "image": "https://onerunahead.com/img/fluss.jpg",
+            "image": "https://onerunahead.com/img/teilen.jpg",
             "inLanguage": "de",
             "applicationCategory": "HealthApplication",
             "applicationSubCategory": "Lauftraining",
@@ -143,8 +143,10 @@
       content="Dein Coach denkt einen Lauf voraus. Trainiere mit Jana oder Marc und einem persönlichen Laufplan für dein iPhone, mit oder ohne Apple Watch."
     />
     <link rel="icon" href="img/zeichen.svg" />
-    <link rel="stylesheet" href="start.css?v=uhr-2" />
-    <script src="start.js?v=uhr-2" defer></script>
+    <link rel="stylesheet" href="basis.css?v=bahn-1" />
+    <link rel="stylesheet" href="start.css?v=bahn-1" />
+    <script src="menue.js?v=bahn-1" defer></script>
+    <script src="start.js?v=bahn-1" defer></script>
     <script src="kraft.js?v=1" defer></script>
     <script src="beta.js" defer></script>
   </head>
@@ -218,9 +220,7 @@
           <a href="#plan">Dein Plan</a><a href="#coaches">Jana &amp; Marc</a><a href="#uhr">Apple Watch</a
           ><a href="#kraft">Kraft</a><a href="#fragen">Fragen</a>
         </nav>
-        <a href="#testen" class="btn small"
-          >Zur Beta <svg class="icon" aria-hidden="true"><use href="#arrow" /></svg
-        ></a>
+        <a href="#testen" class="btn small" aria-label="Für die Beta vormerken"><span><span class="weit">Beta </span>vormerken</span><svg class="icon" aria-hidden="true"><use href="#arrow" /></svg></a>
         <button id="menu" aria-label="Menü öffnen" aria-expanded="false" aria-controls="links">
           <span></span><span></span>
         </button>
@@ -486,14 +486,20 @@
                 ><img
                   id="screen"
                   src="img/uhr-locker.png"
+                  data-jana="img/uhr-locker.png"
+                  data-marc="img/uhr-locker-marc.png"
                   alt="Puls 127, im Zielbereich von 118 bis 135 Schlägen pro Minute."
                 /><img
                   hidden
                   src="img/uhr-ruhiger.png"
+                  data-jana="img/uhr-ruhiger.png"
+                  data-marc="img/uhr-ruhiger-marc.png"
                   alt="Puls 146. Die Uhr empfiehlt, etwas ruhiger zu laufen."
                 /><img
                   hidden
                   src="img/uhr-tempo.png"
+                  data-jana="img/uhr-tempo.png"
+                  data-marc="img/uhr-tempo-marc.png"
                   alt="Tempo vier Minuten 50 pro Kilometer. Noch 55 Sekunden im schnellen Abschnitt."
                 />
               </div>
@@ -570,7 +576,7 @@
             Mit der Krone trägst du nach jedem Satz die Wiederholungen ein, bei Hantelübungen auch das Gewicht.
             Dann zählt die Uhr deine Pause herunter.
           </p>
-          <a class="btn" href="#testen">Zur kostenlosen Beta <svg class="icon" aria-hidden="true"><use href="#arrow" /></svg></a>
+          <a class="btn" href="#testen">Für die Beta vormerken <svg class="icon" aria-hidden="true"><use href="#arrow" /></svg></a>
         </div>
       </section>
       <section class="page qa" id="fragen" aria-labelledby="faqTitle">

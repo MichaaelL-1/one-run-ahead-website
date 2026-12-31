@@ -1,150 +1,6 @@
-/* Layout: Zwölferraster, sehr große schmale Überschriften, vollflächige Fotos, die Bahn-Blase als wiederkehrende Form.
-   Farben wie in der App. Schriften liegen in schrift/ und werden von nirgendwo sonst geladen. */
-@font-face {
-  font-family: 'Bricolage';
-  src: url('schrift/bricolage.woff2') format('woff2');
-  font-weight: 200 800;
-  font-stretch: 75% 100%;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Instrument';
-  src: url('schrift/instrument.woff2') format('woff2');
-  font-weight: 400 700;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Fraunces';
-  src: url('schrift/fraunces-kursiv.woff2') format('woff2');
-  font-weight: 100 900;
-  font-style: italic;
-  font-display: swap;
-}
-
-:root {
-  --long-run: #194b38;
-  --warm-run: #a77136;
-  --orange: #b44628;
-  --ink: #27211b;
-  --action: #ae4028;
-  --track: #c8553d;
-  --lane: #f8efdb94;
-  --dark: #6a2d20;
-  --soft: #ffd1b7;
-  --accent: #feaa80;
-  --panel-text: #ffede1;
-  --panel-line: #da9985;
-  --wrist: #f6e3d6;
-  --wrist-line: #9c6553;
-  --wrist-divider: #dbbda7;
-  --paper: #fbf4e8;
-  --light: #fffaf0;
-  --line: #d8cebc;
-  --muted: #665d52;
-  --head: Bricolage, Arial, sans-serif;
-  --body: Instrument, Arial, sans-serif;
-  --italic: Fraunces, Georgia, serif;
-  color: var(--ink);
-  background: var(--paper);
-  font: 17px/1.48 var(--body);
-  scroll-behavior: smooth;
-  --scroll-gap: calc(var(--head-height, 90px) + var(--spur, 0px) + 8px);
-  -webkit-font-smoothing: antialiased;
-}
-/* Logo und Bedienung folgen der Wahl. Laufarten und Warnungen behalten ihre Farben. */
-:root[data-coach='marc'] {
-  --action: #24543f;
-  --track: #2f6b50;
-  --dark: #113f30;
-  --soft: #bce9c7;
-  --accent: #90d9ac;
-  --panel-text: #e8f4e5;
-  --panel-line: #92afa0;
-  --wrist: #e5ecdc;
-  --wrist-line: #6a9074;
-  --wrist-divider: #becfb9;
-}
-* {
-  box-sizing: border-box;
-}
-body,
-h1,
-h2,
-h3,
-p,
-blockquote,
-figure {
-  margin: 0;
-}
-a {
-  color: inherit;
-  text-underline-offset: 0.18em;
-}
-a,
-button,
-summary {
-  -webkit-tap-highlight-color: transparent;
-  touch-action: manipulation;
-}
-button,
-summary {
-  cursor: pointer;
-}
-button {
-  color: inherit;
-  font: inherit;
-  background: transparent;
-  border: none;
-  padding: 0;
-}
-a:focus-visible,
-button:focus-visible,
-summary:focus-visible {
-  outline: 3px solid var(--action);
-  outline-offset: 5px;
-}
+/* Nur für die Startseite. Alles Gemeinsame steht in basis.css. */
 .flow :focus-visible {
   outline-color: var(--soft);
-}
-img,
-video,
-svg {
-  display: block;
-  max-width: 100%;
-}
-[hidden] {
-  display: none !important;
-}
-::selection {
-  color: var(--dark);
-  background: var(--soft);
-}
-.skip {
-  position: absolute;
-  top: -150px;
-  left: 1em;
-  background: var(--dark);
-  color: white;
-  padding: 12px;
-  z-index: 6;
-}
-.skip:focus {
-  top: 0;
-}
-.page {
-  width: min(88%, 1300px);
-  margin-inline: auto;
-}
-/* Die Kopfzeile behält ihre Höhe. Auf kleinen Bildschirmen liegt die
-   zusätzliche Gerade über dem Inhalt, damit der Scrollpunkt stabil bleibt. */
-header {
-  position: sticky;
-  top: 0;
-  z-index: 5;
-  background: var(--paper);
-}
-.top {
-  position: relative;
 }
 #kopfbahn {
   display: flex;
@@ -210,11 +66,6 @@ header.angedockt #kopfbahn {
 #head-toggle:hover {
   background: color-mix(in srgb, var(--action) 9%, transparent);
 }
-@media (min-width: 1051px) {
-  .top .btn {
-    margin-left: clamp(22px, 2.8vw, 42px);
-  }
-}
 @media (max-width: 1050px) {
   :root:not(.no-js) {
     --spur: 48px;
@@ -269,108 +120,20 @@ header.angedockt #kopfbahn {
   }
 }
 
-.top,
-.last,
-.last nav,
-#links,
 .actions,
 .duo,
-.hear,
-.logo,
-.btn,
-.label {
+.hear {
   display: flex;
   align-items: center;
 }
-.logo {
-  color: var(--action);
-  font: 790 clamp(1.23rem, 1.9vw, 1.72rem) / 1 var(--head);
-  letter-spacing: -0.05em;
-  gap: 0.32em;
-  white-space: nowrap;
+.hear {
   text-decoration: none;
 }
-.logo svg {
-  color: var(--track);
-  margin-left: -0.08em;
-  width: 1.75em;
-  height: 1.75em;
-}
-.top,
-.last {
-  justify-content: space-between;
-  border-bottom: 1px solid var(--line);
-  padding: 21px 0;
-}
-#links,
-.last nav {
-  font-size: 0.93rem;
-  gap: clamp(22px, 3vw, 53px);
-  font-weight: 570;
-}
-#links a,
-.last nav a,
-.hear,
-.btn {
-  text-decoration: none;
-}
-#links a:hover,
-.last nav a:hover,
 .hear:hover span:last-child {
   text-decoration: underline;
   text-decoration-thickness: 1.5px;
   text-underline-offset: 5px;
   color: var(--action);
-}
-.btn {
-  background: var(--action);
-  color: var(--light);
-  font-weight: 650;
-  gap: 1em;
-  padding: 1em 1.52em;
-  border-radius: 55px;
-  line-height: 1.1;
-  transition: background 0.22s;
-  justify-content: center;
-  width: fit-content;
-}
-.btn:hover {
-  background: var(--dark);
-}
-.icon,
-.line {
-  width: 1.2em;
-  height: 1.2em;
-  flex: none;
-}
-.icon {
-  transition: translate 0.22s;
-}
-.line {
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.9;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-.btn:hover .icon {
-  translate: 3px 0;
-}
-.btn:hover .down {
-  translate: 0 3px;
-}
-.down {
-  transform: rotate(90deg);
-}
-.out {
-  transform: rotate(-42deg);
-}
-.btn.small {
-  font-size: 0.91rem;
-  padding: 0.87em 1.31em;
-}
-#menu {
-  display: none;
 }
 .hero {
   display: grid;
@@ -387,51 +150,15 @@ header.angedockt #kopfbahn {
 .betaGrid > div:first-child {
   container-type: inline-size;
 }
-.label {
-  font-size: clamp(0.7rem, 0.88vw, 0.82rem);
-  font-weight: 700;
-  letter-spacing: 0.111em;
-  text-transform: uppercase;
-  gap: 12px;
-  color: var(--action);
-  line-height: 1.4;
-}
-.label svg {
-  width: 1.7em;
-  height: 1.5em;
-}
-h1,
-h2,
-h3 {
-  font-family: var(--head);
-  font-weight: 735;
-  letter-spacing: -0.02em;
-  line-height: 0.99;
-  text-wrap: balance;
-  font-variation-settings: 'wdth' 98;
-}
 h1 {
   font-size: 12.43cqw;
   line-height: 1;
   white-space: nowrap;
   margin-top: 4.7cqw;
 }
-em {
-  color: var(--action);
-  font: italic 560 1em/1.09 var(--italic);
-  letter-spacing: -0.05em;
-}
 h1 em {
   font-size: 0.966em;
   letter-spacing: -0.045em;
-}
-h2 {
-  font-size: clamp(3rem, 5.1vw, 4.7rem);
-  margin-top: 22px;
-}
-h2 em {
-  letter-spacing: -0.04em;
-  font-size: 0.98em;
 }
 .lead {
   font-size: clamp(1.06rem, 3.54cqw, 1.36rem);
@@ -515,61 +242,6 @@ header.angedockt + main #run-toggle {
 }
 #run-toggle:hover {
   background: #2412093d;
-}
-/* Eigene, neutrale Uhr. Das Armband ist die Laufbahn, drei Spuren in der Farbe des Coaches.
-   Es läuft bis zum Rand des umgebenden Feldes, das den Überstand abschneidet. */
-.device {
-  position: relative;
-  isolation: isolate;
-  aspect-ratio: 100/118;
-  container-type: inline-size;
-}
-.band {
-  position: absolute;
-  z-index: -1;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  overflow: visible;
-  fill: var(--track);
-  stroke: none;
-}
-.case {
-  position: relative;
-  display: grid;
-  place-items: center;
-  width: 100%;
-  height: 100%;
-  border-radius: 29%/24.6%;
-  background: linear-gradient(150deg, #6b5f56, #2d2621 22% 74%, #574c44);
-  box-shadow:
-    0 0 0 0.35cqw #1a1411,
-    0 1.6cqw 3.4cqw #2412095c,
-    0 5cqw 9cqw #24120938;
-}
-.case:before {
-  content: '';
-  position: absolute;
-  inset: 1.5cqw;
-  background: #000;
-  border-radius: 27.8%/23.4%;
-}
-.case i {
-  position: absolute;
-  z-index: -1;
-  right: -2.9cqw;
-  top: 42%;
-  width: 5cqw;
-  height: 16%;
-  border-radius: 0 2.2cqw 2.2cqw 0/0 3cqw 3cqw 0;
-  background: linear-gradient(#574c44, #2d2621 30% 70%, #1a1411);
-  box-shadow: 0 0 0 0.35cqw #1a1411;
-}
-.case img {
-  position: relative;
-  width: 92.5%;
-  height: auto;
-  border-radius: 25%/21%;
 }
 /* iPhone im Titelbild. Es zeigt den gewählten Coach. */
 .phone {
@@ -822,14 +494,12 @@ header.angedockt + main #run-toggle {
 .coaches {
   padding-block: clamp(64px, 7vw, 115px);
 }
-.sectionHead,
 .pair {
   display: grid;
   grid-template-columns: 52% 43%;
   align-items: end;
   justify-content: space-between;
 }
-.sectionHead > p,
 .info > p:not(.label, .note),
 .betaGrid #warteliste {
   font-size: clamp(1.05rem, 1.42vw, 1.32rem);
@@ -961,15 +631,6 @@ blockquote {
   font-weight: 510;
   color: #6b6259;
 }
-.note {
-  font-size: 0.86rem;
-  color: var(--muted);
-  max-width: 90ch;
-}
-.wrist {
-  background: var(--wrist);
-  overflow: hidden;
-}
 .wristGrid {
   grid-template-columns: 47% 47%;
   grid-template-areas: 'watch intro' 'watch controls';
@@ -990,7 +651,7 @@ blockquote {
   container-type: inline-size;
 }
 .mock .device {
-  width: min(64%, 348px);
+  width: min(70%, 382px);
 }
 .watchControls {
   grid-area: controls;
@@ -1044,37 +705,6 @@ blockquote {
   font-size: 14.8cqw;
   letter-spacing: -0.02em;
 }
-.faq details {
-  border-top: 1px solid var(--line);
-  padding: 1.25em 0;
-}
-.faq details:last-child {
-  border-bottom: 1px solid var(--line);
-}
-.faq summary {
-  font: 650 clamp(1.1rem, 1.65vw, 1.4rem) / 1.2 var(--head);
-  letter-spacing: -0.025em;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  list-style: none;
-  gap: 20px;
-}
-.faq summary::-webkit-details-marker {
-  display: none;
-}
-.faq summary::after {
-  content: '+';
-  font: 500 1.45em/1 var(--body);
-  color: var(--action);
-}
-.faq details[open] summary::after {
-  content: '−';
-}
-.faq p {
-  max-width: 57ch;
-  margin-top: 1em;
-}
 .beta {
   background: var(--dark);
   color: var(--light);
@@ -1087,24 +717,8 @@ blockquote {
 .light:hover {
   background: var(--soft);
 }
-.last {
-  padding: 36px 0 22px;
-  margin-bottom: 20px;
-}
-.last .logo {
-  font-size: 1.35rem;
-}
-footer {
-  padding-bottom: 40px;
-}
-footer .note {
-  margin-top: 6px;
-}
 
 @media (max-width: 1150px) {
-  .page {
-    width: 91%;
-  }
   .actions {
     gap: 15px;
   }
@@ -1135,24 +749,11 @@ footer .note {
   }
 }
 @media (max-width: 930px) {
-  :root {
-    font-size: 16px;
-  }
   .hero {
     padding-block: 52px 63px;
   }
   .lead {
     max-width: 35ch;
-  }
-  .logo {
-    font-size: 1.27rem;
-  }
-  .top {
-    padding: 17px 0;
-  }
-  #links {
-    gap: 18px;
-    font-size: 0.91rem;
   }
   .actions {
     gap: 13px;
@@ -1188,77 +789,7 @@ footer .note {
     text-align: center;
   }
 }
-@media (max-width: 860px) {
-  #links {
-    gap: 14px;
-    font-size: 0.84rem;
-  }
-  .logo {
-    font-size: 1.16rem;
-  }
-  .btn.small {
-    padding-inline: 1.05em;
-  }
-}
 @media (max-width: 760px) {
-  .page {
-    width: min(90%, 560px);
-  }
-  #links {
-    display: none;
-    position: absolute;
-    top: calc(100% - 1px);
-    background: var(--paper);
-    width: 100%;
-    padding: 0 0 20px;
-    align-items: stretch;
-  }
-  #links.open {
-    display: grid;
-    gap: 0;
-    box-shadow: 0 24px 26px -25px #202f206b;
-  }
-  #links a {
-    padding: 0.92em 1em;
-    font-size: 1rem;
-    border-bottom: 1px solid var(--line);
-  }
-  #menu {
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
-    width: 36px;
-    height: 40px;
-    align-items: center;
-    justify-content: center;
-    margin-left: 10px;
-    margin-right: -7px;
-  }
-  #menu span {
-    background: var(--action);
-    width: 21px;
-    height: 2px;
-    transition: transform 0.23s;
-  }
-  #menu[aria-expanded='true'] span:first-child {
-    transform: translateY(3.5px) rotate(45deg);
-  }
-  #menu[aria-expanded='true'] span:last-child {
-    transform: translateY(-3.5px) rotate(-45deg);
-  }
-  .logo {
-    font-size: clamp(17px, 5vw, 24px);
-  }
-  .top {
-    padding: 13px 0;
-    position: relative;
-  }
-  .top .btn {
-    font-size: 0.88rem;
-    margin-left: auto;
-    padding: 0.81em 1.03em;
-    gap: 0.56em;
-  }
   .hero {
     display: flex;
     flex-direction: column;
@@ -1268,11 +799,6 @@ footer .note {
   }
   .intro {
     width: 100%;
-  }
-  .label {
-    font-size: 0.71rem;
-    letter-spacing: 0.085em;
-    gap: 9px;
   }
   h1 {
     font-size: 12.45cqw;
@@ -1319,8 +845,7 @@ footer .note {
   .planLayout,
   .wristGrid,
   .qa,
-  .betaGrid,
-  .sectionHead {
+  .betaGrid {
     display: flex;
     flex-direction: column;
     gap: 30px;
@@ -1380,10 +905,6 @@ footer .note {
   }
   .coaches {
     padding-block: 55px;
-  }
-  .sectionHead {
-    padding: 0;
-    gap: 21px;
   }
   .sectionHead h2 {
     font-size: 11.9cqw;
@@ -1463,21 +984,6 @@ footer .note {
     margin-top: 1rem;
     padding-top: 1rem;
   }
-  .faq summary {
-    font-size: 1.12rem;
-  }
-  .faq details {
-    padding: 1.03em 0;
-  }
-  .last {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 18px;
-  }
-  .last nav {
-    flex-wrap: wrap;
-    gap: 22px;
-  }
   .betaGrid {
     gap: 19px;
   }
@@ -1503,15 +1009,6 @@ footer .note {
     padding: 0.72em 0.7em;
     font-size: 0.82rem;
   }
-  .label {
-    font-size: 0.66rem;
-  }
-  .top .btn {
-    padding-inline: 0.85em;
-  }
-  .top .btn .icon {
-    display: none;
-  }
   .decide {
     gap: 6px;
   }
@@ -1521,17 +1018,6 @@ footer .note {
   }
   .sound {
     font-size: 0.87em;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  :root {
-    scroll-behavior: auto;
-  }
-  *,
-  *::after,
-  *::before {
-    transition: none !important;
-    animation: none !important;
   }
 }
 .rules {
@@ -1753,42 +1239,13 @@ main :is(section[id], a, button, input, summary) {
 
 /* Die Detailseiten nutzen denselben dunklen Hintergrund. */
 @media (prefers-color-scheme: dark) {
-  :root {
-    color-scheme: dark;
-    --long-run: #b7e5c4;
-    --warm-run: #d09558;
-    --paper: #241c18;
-    --ink: #fbf3e7;
-    --line: #56473e;
-    --muted: #d3c4b5;
-    --action: #ffa289;
-    --dark: #542417;
-    --wrist: #39251c;
-    --wrist-divider: #80523e;
-    --orange: #ffa289;
-  }
-  :root[data-coach='marc'] {
-    --action: #b7e5c4;
-    --track: #38735b;
-    --dark: #103728;
-    --wrist: #182b25;
-    --wrist-divider: #436458;
-  }
-  .logo svg {
-    color: inherit;
-  }
   .voice:hover,
   .sound:hover {
     color: var(--soft);
   }
-  .btn,
-  .btn:hover,
   .wahl[aria-pressed='true'],
   .watches button[aria-pressed='true'] {
     color: var(--dark);
-  }
-  .btn:hover {
-    background: var(--soft);
   }
   .story,
   .eintragen {
@@ -1905,7 +1362,7 @@ main :is(section[id], a, button, input, summary) {
   background: #221d18;
 }
 .watchCard .device {
-  width: 78%;
+  width: 84%;
 }
 .strengthDemo figcaption {
   margin-top: 1em;
@@ -1928,7 +1385,7 @@ main :is(section[id], a, button, input, summary) {
 /* Die Tasten liegen auf den Originalaufnahmen aus dem watchOS-Simulator. */
 .lift {
   position: relative;
-  width: 92.5%;
+  width: 84.6%;
   aspect-ratio: 416/496;
 }
 .lift img,
@@ -1936,7 +1393,7 @@ main :is(section[id], a, button, input, summary) {
   width: 100%;
   height: 100%;
   max-height: 100%;
-  border-radius: 25%/21%;
+  border-radius: 20%/16.8%;
   object-fit: contain;
 }
 .lift button,

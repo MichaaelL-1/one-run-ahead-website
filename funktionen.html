@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbf4e8">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#241c18">
 <title>Laufen und Krafttraining mit iPhone und Apple Watch · One Run Ahead</title>
 <meta name="description" content="Entdecke die Funktionen von One Run Ahead. Plane Strecken, lass dich beim Laufen begleiten und trainiere mit 56 Kraftübungen mit Video.">
 <link rel="canonical" href="https://onerunahead.com/funktionen.html">
@@ -12,39 +14,41 @@
 <meta property="og:description" content="Entdecke die Funktionen von One Run Ahead. Plane Strecken, lass dich beim Laufen begleiten und trainiere mit 56 Kraftübungen mit Video.">
 <meta property="og:url" content="https://onerunahead.com/funktionen.html">
 <meta property="og:locale" content="de_DE">
-<meta property="og:image" content="https://onerunahead.com/img/fluss.jpg">
-<meta property="og:image:alt" content="Ein Läufer auf einem Uferweg im Morgenlicht.">
+<meta property="og:image" content="https://onerunahead.com/img/teilen.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="One Run Ahead. Dein Coach denkt einen Lauf voraus. Daneben eine Uhr mit dem Puls im Lauf.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="apple-touch-icon" href="img/app-icon.png">
 <link rel="icon" href="img/zeichen.svg" type="image/svg+xml">
-<link rel="stylesheet" href="site.css?v=uhr-2">
-<style>
-  main.start > section:first-child { padding-top: clamp(32px, 5vw, 72px); }
-  h1 { font-size: clamp(2.5rem, 7vw, 5rem); }
-  main { overflow-wrap: anywhere; }
-  .kopfzeile a { font-size: 1rem; font-weight: 600; }
-  .weiter { padding-block: clamp(40px, 6vw, 80px); }
-  @media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after { transition: none !important; animation: none !important; }
-    .pille:hover::after, .register > div:hover .mini { transform: none; }
-  }
-  .schleifen figcaption { position: static; display: inline-block; margin-top: 10px; background: var(--karte); color: var(--tinte); }
-  .schleifen:focus-visible, video:focus-visible { outline: 3px solid var(--terra); outline-offset: -3px; }
-  @media (max-width: 380px) { .uhr { width: 29vw; } }
-  @media (min-width: 900px) { main.start > #uhr { padding-top: 24px; } }
-</style>
+<link rel="stylesheet" href="basis.css?v=bahn-1">
+<link rel="stylesheet" href="seiten.css?v=bahn-1">
+<script src="menue.js?v=bahn-1" defer></script>
 </head>
 <body>
-<header class="kopf"><div class="breit">
-  <a class="marke" href="./" aria-label="One Run Ahead – Startseite"><img class="zeichen-hell" src="img/zeichen.svg" alt=""><img class="zeichen-dunkel" src="img/zeichen-hell.svg" alt=""><span lang="en"><b>One Run Ahead</b></span></a>
-  <nav aria-label="Hauptnavigation"><a href="training.html">Training</a><a class="pille" href="./#testen">Beta</a></nav>
-</div></header>
-<main class="start">
-  <section class="kraft" id="kraft">
-    <div class="breit">
-      <div class="kopfzeile zwei">
-        <p class="marke-klein">In der App</p>
-        <h1>Kraft fürs <em class="k">Laufen.</em></h1>
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position: absolute"><defs>
+  <symbol id="zeichen" viewBox="0 0 100 100" fill="currentColor"><path d="M23.3 68L20.33 90.9A1.7 1.7 0 0 0 23.05 92.35L49 72z" /><path d="M36 13H64a30 30 0 0 1 0 60H36a30 30 0 0 1 0 -60z" /><path fill="var(--paper)" fill-rule="evenodd" d="M36 19.8H64a23.2 23.2 0 0 1 0 46.4H36a23.2 23.2 0 0 1 0 -46.4zM36 23.2H64a19.8 19.8 0 0 1 0 39.6H36a19.8 19.8 0 0 1 0 -39.6z" /><path fill="var(--paper)" d="M36 30H64a13 13 0 0 1 0 26H36a13 13 0 0 1 0 -26z" /><path d="M35.00 50.68L36.75 43.68A3.4 3.4 0 0 1 43.34 45.32L41.60 52.32A3.4 3.4 0 0 1 35.00 50.68zM45.20 50.68L48.07 39.18A3.4 3.4 0 0 1 54.67 40.82L51.80 52.32A3.4 3.4 0 0 1 45.20 50.68zM55.40 50.68L59.39 34.68A3.4 3.4 0 0 1 65.99 36.32L62.00 52.32A3.4 3.4 0 0 1 55.40 50.68z" /></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3.5 12h16M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+  <symbol id="bars" viewBox="0 0 28 24"><path d="M3 20l1.5-6M11 20l3-12M19 20l4.5-18" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" /></symbol>
+  <g id="band"><path d="M18-900V-13C18-5 16 0 12 7V111C16 118 18 123 18 131V1018H82V131C82 123 84 118 88 111V7C84 0 82-5 82-13V-900Z" /><path stroke="var(--lane)" stroke-width=".8" d="M39.3-900V1018M60.7-900V1018" /></g>
+</defs></svg>
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+<header>
+  <div class="page top">
+    <a class="logo" href="./" aria-label="One Run Ahead – Startseite"><svg width="46" height="46" aria-hidden="true"><use href="#zeichen" /></svg>One Run Ahead</a>
+    <nav id="links" aria-label="Hauptmenü"><a href="./#plan">Dein Plan</a><a href="./#coaches">Jana &amp; Marc</a><a href="./#uhr">Apple Watch</a><a href="./#kraft">Kraft</a><a href="./#fragen">Fragen</a></nav>
+    <a href="./#testen" class="btn small" aria-label="Für die Beta vormerken"><span><span class="weit">Beta </span>vormerken</span><svg class="icon" aria-hidden="true"><use href="#arrow" /></svg></a>
+    <button type="button" id="menu" hidden aria-label="Menü öffnen" aria-expanded="false" aria-controls="links"><span></span><span></span></button>
+  </div>
+</header>
+<main id="inhalt">
+  <section id="kraft">
+    <div class="page">
+      <div class="sectionHead">
+        <div>
+          <p class="label"><svg aria-hidden="true"><use href="#bars" /></svg>In der App</p>
+          <h1>Kraft fürs <em>Laufen.</em></h1>
+        </div>
         <p>Jana zeigt dir 56 Übungen mit und ohne Hanteln. Dein Coach sagt die Übungen an, die Kamera zählt deine Wiederholungen.<br><a href="#uhr">Apple Watch</a> · <a href="#funktionen">Alle Funktionen</a></p>
       </div>
       <div class="schleifen" role="region" aria-label="Vier Übungen zum Ansehen" tabindex="0">
@@ -56,20 +60,26 @@
     </div>
   </section>
 
-  <section id="uhr">
-    <div class="breit uhrzeile">
-      <div class="uhren">
-        <figure class="uhr"><img src="img/uhr-locker.png" width="416" height="496" loading="lazy" alt="Apple Watch im lockeren Lauf: Puls 127, im Bereich, Tempo 6:30, noch 4 Minuten 26."></figure>
-        <figure class="uhr"><img src="img/uhr-ruhiger.png" width="416" height="496" loading="lazy" alt="Apple Watch im lockeren Lauf: Puls 146, etwas ruhiger laufen, noch 27 Minuten 26."></figure>
-        <figure class="uhr"><img src="img/uhr-tempo.png" width="416" height="496" loading="lazy" alt="Apple Watch im schnellen Abschnitt: 4 Minuten 50 pro Kilometer, Tempo passt, noch 55 Sekunden."></figure>
+  <section class="wrist" id="uhr">
+    <div class="page uhrzeile">
+      <div class="trio">
+        <div class="device"><svg class="band" viewBox="0 0 100 118" aria-hidden="true"><use href="#band" /></svg><div class="case"><i></i><img src="img/uhr-locker.png" width="416" height="496" loading="lazy" alt="Apple Watch im lockeren Lauf: Puls 127, im Bereich, Tempo 6:30, noch 4 Minuten 26."></div></div>
+        <div class="device"><svg class="band" viewBox="0 0 100 118" aria-hidden="true"><use href="#band" /></svg><div class="case"><i></i><img src="img/uhr-ruhiger.png" width="416" height="496" loading="lazy" alt="Apple Watch im lockeren Lauf: Puls 146, etwas ruhiger laufen, noch 27 Minuten 26."></div></div>
+        <div class="device"><svg class="band" viewBox="0 0 100 118" aria-hidden="true"><use href="#band" /></svg><div class="case"><i></i><img src="img/uhr-tempo.png" width="416" height="496" loading="lazy" alt="Apple Watch im schnellen Abschnitt: 4 Minuten 50 pro Kilometer, Tempo passt, noch 55 Sekunden."></div></div>
       </div>
-      <div class="text"><p class="marke-klein">Apple Watch</p><h2>Dein Lauf am <em class="k">Handgelenk.</em></h2><p>Grün zeigt dir, dass du im Zielbereich läufst. Bei Orange läufst du etwas ruhiger. Am Rand siehst du, wie weit du im Abschnitt bist.</p><p>Mit der Uhr kannst du das iPhone zu Hause lassen. Nach den ersten Läufen mit Standort liegt die Karte deiner Gegend auch ohne Netz auf der Uhr.</p><p>Auch das iPhone allein reicht. Du kannst einen Brustgurt für den Puls verbinden oder nach Gefühl und Tempo laufen.</p><p><a href="./#uhr">Die Anzeige der Apple Watch ausprobieren</a></p></div>
+      <div class="uhrtext"><p class="label"><svg aria-hidden="true"><use href="#bars" /></svg>Apple Watch</p><h2>Dein Lauf am <em>Handgelenk.</em></h2><p>Grün zeigt dir, dass du im Zielbereich läufst. Bei Orange läufst du etwas ruhiger. Am Rand siehst du, wie weit du im Abschnitt bist.</p><p>Mit der Uhr kannst du das iPhone zu Hause lassen. Nach den ersten Läufen mit Standort liegt die Karte deiner Gegend auch ohne Netz auf der Uhr.</p><p>Auch das iPhone allein reicht. Du kannst einen Brustgurt für den Puls verbinden oder nach Gefühl und Tempo laufen.</p><p><a href="./#uhr">Die Anzeige der Apple Watch ausprobieren</a></p></div>
     </div>
   </section>
 
-  <section id="funktionen" style="padding-top:0">
-    <div class="breit">
-      <div class="kopfzeile zwei"><p class="marke-klein">Von der Planung bis zum Rückblick</p><h2>Alle <em class="k">Funktionen.</em></h2><p>Du wählst, was du brauchst. Marc und Jana begleiten dich vom ersten Lauf mit Gehpausen bis zum Marathon.</p></div>
+  <section id="funktionen">
+    <div class="page">
+      <div class="sectionHead">
+        <div>
+          <p class="label"><svg aria-hidden="true"><use href="#bars" /></svg>Von der Planung bis zum Rückblick</p>
+          <h2>Alle <em>Funktionen.</em></h2>
+        </div>
+        <p>Du wählst, was du brauchst. Marc und Jana begleiten dich vom ersten Lauf mit Gehpausen bis zum Marathon.</p>
+      </div>
       <div class="register">
         <div><h3>Planen</h3><ul><li>Ziele vom Start ins Laufen bis Marathon</li><li>Messlauf</li><li>Morgens ein Blick auf Schlaf, Ruhepuls, HRV</li><li>Lauf ändern oder absagen</li><li>Urlaub</li><li>Hitze</li><li>Laufband</li><li>Prognose in drei Stufen</li><li>Tempo aus deiner Leistungsdiagnostik</li></ul><div class="mini" role="img" aria-label="Skizze: Wochenplan mit sieben Tagen, heute ein Tempolauf"><svg viewBox="0 0 120 220" aria-hidden="true"><text x="12" y="24" class="mk">WOCHE 7 VON 19</text><text x="12" y="44" class="mt">Diese Woche</text><rect x="8" y="54" width="104" height="118" rx="12" class="mweiss"/><rect x="17.0" y="144" width="9" height="4" rx="4.5" class="m0"/><text x="21.5" y="163" text-anchor="middle" class="mtag">M</text><rect x="30.6" y="102" width="9" height="46" rx="4.5" class="m1"/><text x="35.1" y="163" text-anchor="middle" class="mtag">D</text><rect x="44.2" y="144" width="9" height="4" rx="4.5" class="m0"/><text x="48.7" y="163" text-anchor="middle" class="mtag">M</text><rect x="57.8" y="94" width="9" height="54" rx="4.5" class="m2"/><text x="62.3" y="163" text-anchor="middle" class="mtag heute">D</text><rect x="71.4" y="144" width="9" height="4" rx="4.5" class="m0"/><text x="75.9" y="163" text-anchor="middle" class="mtag">F</text><rect x="85.0" y="112" width="9" height="36" rx="4.5" class="m1"/><text x="89.5" y="163" text-anchor="middle" class="mtag">S</text><rect x="98.6" y="64" width="9" height="84" rx="4.5" class="m3"/><text x="103.1" y="163" text-anchor="middle" class="mtag">S</text><circle cx="62.3" cy="86" r="2.5" class="m2"/><text x="12" y="190" class="mk">HEUTE</text><text x="12" y="206" class="mt2">Tempo, 45 min</text></svg></div></div>
         <div><h3>Laufen</h3><ul><li>Ansagen mit der Stimme deines Coaches</li><li>Kurze Tipps unterwegs</li><li>Geführte Intervalle</li><li>Apple Watch, auch ohne iPhone</li><li>Brustgurt</li><li>Wetter für deinen Lauf</li><li>Live-Anzeige auf dem Sperrbildschirm</li></ul><div class="mini" role="img" aria-label="Skizze: Anzeige im Lauf mit Puls 134, im Bereich, noch 8 Minuten 20"><svg viewBox="0 0 120 220" aria-hidden="true"><rect width="120" height="220" class="mgruen"/><text x="12" y="24" class="mkh">LOCKER · 2 VON 3</text><text x="12" y="92" class="mzh">134</text><path d="M96 66c-5-7-15-2-11 6 2 4 7 7 11 11 4-4 9-7 11-11 4-8-6-13-11-6Z" transform="translate(101 21) scale(.55) translate(-96 -73)" class="mherz"/><text x="12" y="116" class="mok">✓ Im Bereich</text><rect x="12" y="130" width="96" height="8" rx="4" class="mbahn"/><rect x="12" y="130" width="58" height="8" rx="4" class="mokf"/><text x="12" y="164" class="mkh">NOCH</text><text x="12" y="190" class="mth">8:20</text><text x="70" y="164" class="mkh">TEMPO</text><text x="70" y="190" class="mth">6:10</text><text x="12" y="208" class="mkh">„Genau dein Tempo.“</text></svg></div></div>
@@ -79,19 +89,19 @@
       </div>
     </div>
   </section>
-  <nav class="breit rufe weiter" aria-label="Weiterlesen">
-    <a class="pille" href="./#testen">Zur Beta</a>
-    <a class="zweit" href="training.html">So entsteht dein Trainingsplan</a>
+  <nav class="page weiter" aria-label="Weiterlesen">
+    <a class="btn" href="./#testen">Für die Beta vormerken <svg class="icon" aria-hidden="true"><use href="#arrow" /></svg></a>
+    <a href="training.html">So entsteht dein Trainingsplan</a>
     <a href="./">Zur Startseite</a>
   </nav>
 </main>
-<footer class="fuss"><div class="breit">
-  <nav aria-label="Rechtliches und Hilfe"><a href="datenschutz.html">Datenschutz</a><a href="hilfe.html">Hilfe</a><a href="impressum.html">Impressum</a></nav>
-  <p>Marc und Jana sind erfundene Figuren. Ihre Bilder, Stimmen und Videos sind mit KI erzeugt.</p>
-  <p>One Run Ahead gibt Trainingsempfehlungen und ersetzt keine ärztliche Beratung.</p>
-  <p>Eine App von <a href="https://leotio.com/de/studios/">Leotio Studios</a>.</p>
-  <p class="wortmarke" aria-hidden="true"><span lang="en"><b>One Run Ahead</b></span></p>
-</div></footer>
+<footer class="page">
+  <div class="last">
+    <a class="logo" href="./" aria-label="One Run Ahead – Startseite"><svg width="38" height="38" aria-hidden="true"><use href="#zeichen" /></svg>One Run Ahead</a>
+    <nav aria-label="Weitere Informationen"><a href="hilfe.html">Hilfe</a><a href="datenschutz.html">Datenschutz</a><a href="impressum.html">Impressum</a></nav>
+  </div>
+  <p class="note">Eine App von <a href="https://leotio.com/de/studios/">Leotio Studios</a>. Die App gibt Trainingsempfehlungen und ersetzt keine ärztliche Beratung. Marc und Jana sind erfundene Figuren. Ihre Bilder, Stimmen und Videos sind mit KI erzeugt.</p>
+</footer>
 <script>
 // Bei reduzierter Bewegung starten die Videos nur über die Wiedergabesteuerung.
 (() => {

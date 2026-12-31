@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbf4e8">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#241c18">
 <title>Impressum · One Run Ahead</title>
 <link rel="canonical" href="https://onerunahead.com/impressum.html">
 <meta property="og:type" content="website">
@@ -11,60 +13,101 @@
 <meta property="og:description" content="Anbieter und Kontakt.">
 <meta property="og:url" content="https://onerunahead.com/impressum.html">
 <meta property="og:locale" content="de_DE">
-<meta property="og:image" content="https://onerunahead.com/img/fluss.jpg">
-<meta property="og:image:width" content="1100">
-<meta property="og:image:height" content="825">
-<meta property="og:image:alt" content="Läuferin am Fluss im Morgenlicht">
+<meta property="og:image" content="https://onerunahead.com/img/teilen.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="One Run Ahead. Dein Coach denkt einen Lauf voraus. Daneben eine Uhr mit dem Puls im Lauf.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="apple-touch-icon" href="img/app-icon.png">
 <meta name="description" content="Anbieter und Kontakt.">
 <link rel="icon" href="img/zeichen.svg" type="image/svg+xml">
-<link rel="stylesheet" href="site.css?v=uhr-2">
+<link rel="stylesheet" href="basis.css?v=bahn-1">
+<link rel="stylesheet" href="seiten.css?v=bahn-1">
+<script src="menue.js?v=bahn-1" defer></script>
 </head>
 <body>
-<header class="kopf"><div class="breit">
-  <a class="marke" href="./"><img class="zeichen-hell" src="img/zeichen.svg" alt=""><img class="zeichen-dunkel" src="img/zeichen-hell.svg" alt=""><b lang="en">One Run Ahead</b></a>
-  <div class="kopfbahn" id="kopfbahn" aria-hidden="true"><span class="strich"><i></i></span></div>
-  <nav aria-label="Hauptnavigation"><a class="pille" href="./#testen">Beta</a></nav>
-</div></header>
-<main class="textseite breit">
-  <h1>Impressum</h1>
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position: absolute"><defs>
+  <symbol id="zeichen" viewBox="0 0 100 100" fill="currentColor"><path d="M23.3 68L20.33 90.9A1.7 1.7 0 0 0 23.05 92.35L49 72z" /><path d="M36 13H64a30 30 0 0 1 0 60H36a30 30 0 0 1 0 -60z" /><path fill="var(--paper)" fill-rule="evenodd" d="M36 19.8H64a23.2 23.2 0 0 1 0 46.4H36a23.2 23.2 0 0 1 0 -46.4zM36 23.2H64a19.8 19.8 0 0 1 0 39.6H36a19.8 19.8 0 0 1 0 -39.6z" /><path fill="var(--paper)" d="M36 30H64a13 13 0 0 1 0 26H36a13 13 0 0 1 0 -26z" /><path d="M35.00 50.68L36.75 43.68A3.4 3.4 0 0 1 43.34 45.32L41.60 52.32A3.4 3.4 0 0 1 35.00 50.68zM45.20 50.68L48.07 39.18A3.4 3.4 0 0 1 54.67 40.82L51.80 52.32A3.4 3.4 0 0 1 45.20 50.68zM55.40 50.68L59.39 34.68A3.4 3.4 0 0 1 65.99 36.32L62.00 52.32A3.4 3.4 0 0 1 55.40 50.68z" /></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3.5 12h16M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+  <symbol id="bars" viewBox="0 0 28 24"><path d="M3 20l1.5-6M11 20l3-12M19 20l4.5-18" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" /></symbol>
+</defs></svg>
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+<header>
+  <div class="page top">
+    <a class="logo" href="./" aria-label="One Run Ahead – Startseite"><svg width="46" height="46" aria-hidden="true"><use href="#zeichen" /></svg>One Run Ahead</a>
+    <nav id="links" aria-label="Hauptmenü"><a href="./#plan">Dein Plan</a><a href="./#coaches">Jana &amp; Marc</a><a href="./#uhr">Apple Watch</a><a href="./#kraft">Kraft</a><a href="./#fragen">Fragen</a></nav>
+    <a href="./#testen" class="btn small" aria-label="Für die Beta vormerken"><span><span class="weit">Beta </span>vormerken</span><svg class="icon" aria-hidden="true"><use href="#arrow" /></svg></a>
+    <button type="button" id="menu" hidden aria-label="Menü öffnen" aria-expanded="false" aria-controls="links"><span></span><span></span></button>
+  </div>
+</header>
+<main class="page textseite" id="inhalt">
+  <div class="titel">
+    <p class="label"><svg aria-hidden="true"><use href="#bars" /></svg>Rechtliches</p>
+    <h1>Impressum</h1>
   <p class="stand">Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG) für diese Website und die App One Run Ahead.</p>
-
-  <h2>Anbieter</h2>
-  <p>Leotio GmbH<br>Fährstraße 217<br>40221 Düsseldorf<br>Deutschland</p>
-
-  <h2>Vertreten durch</h2>
-  <p>Dr. Michael Leicht, Geschäftsführer</p>
-
-  <h2>Kontakt</h2>
-  <p>E-Mail: <a href="mailto:info@leotio.com">info@leotio.com</a></p>
-
-  <h2>Registereintrag</h2>
-  <p>Amtsgericht Düsseldorf, HRB 115069. Umsatzsteuer-Identifikationsnummer: DE479510571.</p>
-
-  <h2>Verbraucher&shy;streit&shy;beilegung</h2>
-  <p>Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
-
-  <h2>Hinweis zu KI-erzeugten Inhalten</h2>
-  <p>Marc und Jana sind erfundene Figuren. Ihre Bilder, Stimmen und Videos auf dieser Website und in der App sind mit KI erzeugt. Abgebildet sind keine wirklichen Personen.</p>
-
-  <h2>Hinweis zum Training</h2>
-  <p>One Run Ahead gibt Trainingsempfehlungen. Die App ist kein Medizinprodukt, stellt keine Diagnosen und ersetzt keine ärztliche Beratung.</p>
-
-  <h2>Marken</h2>
-  <p>iPhone und Apple Watch sind Marken der Apple Inc., eingetragen in den USA und weiteren Ländern.</p>
-
-  <h2>Kartendaten in der App</h2>
-  <p>Karten von Apple. Wege: OpenFreeMap © OpenMapTiles, Daten von OpenStreetMap. Höhen: Mapzen Terrain Tiles. Luftbilder im Streckenflug-Video: Geobasis NRW; Bayerische Vermessungsverwaltung, <a href="https://www.geodaten.bayern.de">www.geodaten.bayern.de</a> (CC BY 4.0); Datenquelle: <a href="https://basemap.at">basemap.at</a> (CC BY 4.0).</p>
+  </div>
+  <section>
+    <h2>Anbieter</h2>
+    <div>
+    <p>Leotio GmbH<br>Fährstraße 217<br>40221 Düsseldorf<br>Deutschland</p>
+    </div>
+  </section>
+  <section>
+    <h2>Vertreten durch</h2>
+    <div>
+    <p>Dr. Michael Leicht, Geschäftsführer</p>
+    </div>
+  </section>
+  <section>
+    <h2>Kontakt</h2>
+    <div>
+    <p>E-Mail: <a href="mailto:info@leotio.com">info@leotio.com</a></p>
+    </div>
+  </section>
+  <section>
+    <h2>Registereintrag</h2>
+    <div>
+    <p>Amtsgericht Düsseldorf, HRB 115069. Umsatzsteuer-Identifikationsnummer: DE479510571.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Verbraucher&shy;streit&shy;beilegung</h2>
+    <div>
+    <p>Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Hinweis zu KI-erzeugten Inhalten</h2>
+    <div>
+    <p>Marc und Jana sind erfundene Figuren. Ihre Bilder, Stimmen und Videos auf dieser Website und in der App sind mit KI erzeugt. Abgebildet sind keine wirklichen Personen.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Hinweis zum Training</h2>
+    <div>
+    <p>One Run Ahead gibt Trainingsempfehlungen. Die App ist kein Medizinprodukt, stellt keine Diagnosen und ersetzt keine ärztliche Beratung.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Marken</h2>
+    <div>
+    <p>iPhone und Apple Watch sind Marken der Apple Inc., eingetragen in den USA und weiteren Ländern.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Kartendaten in der App</h2>
+    <div>
+    <p>Karten von Apple. Wege: OpenFreeMap © OpenMapTiles, Daten von OpenStreetMap. Höhen: Mapzen Terrain Tiles. Luftbilder im Streckenflug-Video: Geobasis NRW; Bayerische Vermessungsverwaltung, <a href="https://www.geodaten.bayern.de">www.geodaten.bayern.de</a> (CC BY 4.0); Datenquelle: <a href="https://basemap.at">basemap.at</a> (CC BY 4.0).</p>
+    </div>
+  </section>
 </main>
 
-<footer class="fuss"><div class="breit">
-  <nav aria-label="Rechtliches"><a href="datenschutz.html">Datenschutz</a><a href="hilfe.html">Hilfe</a><a href="impressum.html">Impressum</a></nav>
-  <p>Marc und Jana sind erfundene Figuren. Ihre Bilder, Stimmen und Videos sind mit KI erzeugt.</p>
-  <p>One Run Ahead gibt Trainingsempfehlungen und ersetzt keine ärztliche Beratung.</p>
-  <p>Eine App von <a href="https://leotio.com/de/studios/">Leotio Studios</a>.</p>
-  <p class="wortmarke" aria-hidden="true"><b>One Run Ahead</b></p>
-</div></footer>
+<footer class="page">
+  <div class="last">
+    <a class="logo" href="./" aria-label="One Run Ahead – Startseite"><svg width="38" height="38" aria-hidden="true"><use href="#zeichen" /></svg>One Run Ahead</a>
+    <nav aria-label="Weitere Informationen"><a href="hilfe.html">Hilfe</a><a href="datenschutz.html">Datenschutz</a><a href="impressum.html">Impressum</a></nav>
+  </div>
+  <p class="note">Eine App von <a href="https://leotio.com/de/studios/">Leotio Studios</a>. Die App gibt Trainingsempfehlungen und ersetzt keine ärztliche Beratung. Marc und Jana sind erfundene Figuren. Ihre Bilder, Stimmen und Videos sind mit KI erzeugt.</p>
+</footer>
 </body>
 </html>
